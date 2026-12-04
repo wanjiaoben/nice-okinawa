@@ -1192,5 +1192,23 @@
     "閱讀",
     "読む",
     "Read"
+  ],
+  "BR2026069Title": [
+    "札幌手稻12月3日恢复营业：早季开放范围扩大，12月5日起计划开行巴士",
+    "札幌手稻12月3日恢復營業：早季開放範圍擴大，12月5日起預計開行巴士",
+    "サッポロテイネが12月3日に営業再開：滑走範囲拡大、12月5日からバス運行予定",
+    "Sapporo Teine reopened December 3: more early-season runs and bus services planned from December 5"
+  ],
+  "BR2026069Desc": [
+    "北海道札幌手稻滑雪场（Sapporo Teine）因积雪条件不佳自11月24日起暂停营业，12月3日恢复Highland Zone营业。雪场12月4日公告进一步确认，计划开放的雪道包括City View Cruise、部分City View Panorama、Natural及Paradise，已可从山顶滑至Highland Ski Center。当天计划运行三部缆车，但并非全山开放。",
+    "北海道札幌手稻滑雪場（Sapporo Teine）因積雪條件不佳自11月24日起暫停營業，12月3日恢復Highland Zone營業。雪場12月4日公告進一步確認，預計開放的雪道包括City View Cruise、部分City View Panorama、Natural及Paradise，已可從山頂滑至Highland Ski Center。當天預計運行三部纜車，但並非全山開放。",
+    "北海道のサッポロテイネは積雪状況により11月24日から営業を休止していましたが、12月3日にハイランドゾーンの営業を再開しました。12月4日の公式案内では、シティビュークルーズ、シティビューパノラマの一部、ナチュラル、パラダイスが開放予定で、山頂からハイランドスキーセンターまで滑走可能とされています。当日はリフト3基の運行が予定されていますが、全山オープンではありません。",
+    "Sapporo Teine in Hokkaido suspended operations on November 24 due to poor snow conditions and reopened its Highland Zone on December 3. The resort’s December 4 update lists City View Cruise, part of City View Panorama, Natural and Paradise as planned open runs, with skiing possible from the summit to the Highland Ski Center. Three lifts are scheduled to operate that day; the entire mountain is not open."
+  ],
+  "BR2026069Read": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }
