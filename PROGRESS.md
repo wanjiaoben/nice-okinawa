@@ -76,3 +76,5 @@ HB-443（2026-11-28，B内容）：仅将公司成立年份改2015，英文estab
 BR-2026-065: Publish approved v2 four-language Sapporo Ski Shuttle news and existing news entries, no images or program changes. Wan 2026-12-02 发吧, publish 12-03.
 
 BR-2026-067: Publish approved v1 four-language Niseko early-season lift pass news and existing news entries, no images or program changes. Wan 2026-12-03 本对话 BR-2026-067 发吧.
+
+BR-2026-068: Approved four-language Ikusei Shuro training-provider call article and existing news entries. Wan 2026-12-04 本对话「发吧 两个新闻稿」批准068 v1及069 v2；本PR只含068，无程序/支付变更。
