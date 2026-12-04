@@ -78,3 +78,5 @@ BR-2026-065: Publish approved v2 four-language Sapporo Ski Shuttle news and exis
 BR-2026-067: Publish approved v1 four-language Niseko early-season lift pass news and existing news entries, no images or program changes. Wan 2026-12-03 本对话 BR-2026-067 发吧.
 
 BR-2026-068: Approved four-language Ikusei Shuro training-provider call article and existing news entries. Wan 2026-12-04 本对话「发吧 两个新闻稿」批准068 v1及069 v2；本PR只含068，无程序/支付变更。
+
+BR-2026-069: Approved four-language Sapporo Teine reopening article and existing news entries. Wan 2026-12-04 本对话「发吧 两个新闻稿」批准068 v1及069 v2；本PR只含069，无程序/支付变更。
