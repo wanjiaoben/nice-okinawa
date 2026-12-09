@@ -82,3 +82,5 @@ BR-2026-068: Approved four-language Ikusei Shuro training-provider call article 
 BR-2026-069: Approved four-language Sapporo Teine reopening article and existing news entries. Wan 2026-12-04 本对话「发吧 两个新闻稿」批准068 v1及069 v2；本PR只含069，无程序/支付变更。
 
 BR-2026-070: Approved four-language JLPT follow-up article. Wan approved past-tense lead on 2026-12-07 and then 本对话「同意更正学习入口并发布」; only this article, no runtime/payment change.
+
+BR-2026-073: Rusutsu three-mountain connection news in four languages (HB-699). Claude second review 2026-12-09; parking sentence per HB-699; no program change.
