@@ -92,3 +92,9 @@ Muse-1210-06: news sapporo-snow-31cm-frozen-roads-20261210 in four languages. Cl
 Muse-1210-07: news taketomi-nft-stamp-rally-mahalo-shrimp-202612 in four languages. Claude second review 2026-12-10 passed (fixes applied); Wan 2026-12-10「a,c,d,e 上新闻稿」; no program change.
 
 Muse-1210-08: news us-25-year-rule-2027-eligibility-calendar in four languages. Claude second review 2026-12-10 passed (fixes applied); Wan 2026-12-10「a,c,d,e 上新闻稿」; no program change.
+
+HB-731 (BR-2026-074): news tedako-chatan-liner-weekend-bus-202612 in four languages. Claude second review 2026-12-10 passed (no changes); Wan 2026-12-10「1,2,3 上新闻稿」; no program change.
+
+HB-732 (BR-2026-075): news fukuyama-japanese-learning-subsidy-deadline-20261228 in four languages. Claude second review 2026-12-10 passed (no changes); Wan 2026-12-10「1,2,3 上新闻稿」; no program change.
+
+HB-733 (BR-2026-076): news niseko-hanazono-night-skiing-20261212 in four languages. Claude second review 2026-12-10 passed (no changes); Wan 2026-12-10「1,2,3 上新闻稿」; no program change.
