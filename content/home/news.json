@@ -1,5 +1,29 @@
 [
   {
+    "id": "NEWS20261210H",
+    "slug": "niseko-hanazono-night-skiing-20261212",
+    "date": "2026.12.10",
+    "title": "NEWS20261210HTitle",
+    "description": "NEWS20261210HDesc",
+    "link": "NEWS20261210HRead"
+  },
+  {
+    "id": "NEWS20261210G",
+    "slug": "fukuyama-japanese-learning-subsidy-deadline-20261228",
+    "date": "2026.12.10",
+    "title": "NEWS20261210GTitle",
+    "description": "NEWS20261210GDesc",
+    "link": "NEWS20261210GRead"
+  },
+  {
+    "id": "NEWS20261210F",
+    "slug": "tedako-chatan-liner-weekend-bus-202612",
+    "date": "2026.12.10",
+    "title": "NEWS20261210FTitle",
+    "description": "NEWS20261210FDesc",
+    "link": "NEWS20261210FRead"
+  },
+  {
     "id": "NEWS20261210E",
     "slug": "us-25-year-rule-2027-eligibility-calendar",
     "date": "2026.12.10",
