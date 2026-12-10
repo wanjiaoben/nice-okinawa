@@ -1336,5 +1336,23 @@
     "閱讀",
     "読む",
     "Read"
+  ],
+  "NEWS20261210ATitle": [
+    "日本日语门槛新规：2027年4月起特定技能2号需B1，BJT 400分可用于证明B2",
+    "日本日語門檻新規：2027年4月起特定技能2號需B1，BJT 400分可用於證明B2",
+    "日本の日本語要件の新基準：2027年4月から特定技能2号にB1、BJT 400点でB2の証明が可能",
+    "Japan's New Japanese-Language Thresholds: B1 Required for Specified Skilled Worker (ii) from April 2027; BJT 400 Accepted as Proof of B2 for Admission"
+  ],
+  "NEWS20261210ADesc": [
+    "据日本出入国在留管理厅相关规则及3News于2026年12月9日的报道，自2027年4月1日起，申请特定技能2号在留资格认定者，须达到日本语教育参照框架B1以上的日语水平。特定技能1号中的巴士司机、出租车司机、铁路运输三类职业，同日适用同一B1标准，取代原有的JLPT N3要求；B1具体以何种考试证明，尚未公布。已在日本居留者的在留资格变更、更新时点，尚未确定。",
+    "據日本出入國在留管理廳相關規則及3News於2026年12月9日的報道，自2027年4月1日起，申請特定技能2號在留資格認定者，須達到日本語教育參照框架B1以上的日語水平。特定技能1號中的巴士司機、出租車司機、鐵路運輸三類職業，同日適用同一B1標準，取代原有的JLPT N3要求；B1具體以何種考試證明，尚未公布。已在日本居留者的在留資格變更、更新時點，尚未確定。",
+    "出入国在留管理庁の関係規則および2026年12月9日付3Newsの報道によると、2027年4月1日から、特定技能2号の在留資格認定を申請する者は、日本語教育の参照枠におけるB1以上の日本語能力が求められます。特定技能1号のうちバス運転手、タクシー運転手、鉄道輸送の3職種についても同日から同じB1基準が適用され、従来のJLPT N3の要件に代わります。B1をどの試験で証明するかは、まだ公表されていません。すでに日本に在留している者の在留資格の変更・更新の時期は、まだ決まっていません。",
+    "Under rules of Japan's Immigration Services Agency, as reported by 3News on 9 December 2026, applicants for a Certificate of Eligibility for the Specified Skilled Worker (ii) status will need Japanese at level B1 or above on the Reference Framework for Japanese Language Education from 1 April 2027. Three occupations under Specified Skilled Worker (i) — bus drivers, taxi drivers, and railway transport workers — will be subject to the same B1 standard from the same date, replacing the previous JLPT N3 requirement; which examination will be accepted as proof of B1 has not yet been announced. The timing for changes and renewals for people already residing in Japan has not yet been decided."
+  ],
+  "NEWS20261210ARead": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }
