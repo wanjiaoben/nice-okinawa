@@ -1354,5 +1354,23 @@
     "閱讀",
     "読む",
     "Read"
+  ],
+  "NEWS20261210CTitle": [
+    "札幌今晨积雪31厘米，路面冻结；北海道冬季行车请放慢速度",
+    "札幌今晨積雪31厘米，路面凍結；北海道冬季行車請放慢速度",
+    "札幌の今朝の積雪は31cm、路面は凍結；北海道の冬道運転は速度を落として",
+    "Sapporo Snow Depth Reaches 31 cm This Morning, Roads Frozen; Slow Down for Winter Driving in Hokkaido"
+  ],
+  "NEWS20261210CDesc": [
+    "据ウェザーニュース2026年12月10日08:10发布的消息，札幌今晨积雪达31厘米，其中01:00至08:00新增4厘米。山区积雪超过50厘米，朱鞠内达55厘米。札幌最低气温为-5.1℃，预计日中最高气温为-2℃，部分路面与步道出现冻结。",
+    "據ウェザーニュース2026年12月10日08:10發布的消息，札幌今晨積雪達31厘米，其中01:00至08:00新增4厘米。山區積雪超過50厘米，朱鞠內達55厘米。札幌最低氣溫為-5.1℃，預計日中最高氣溫為-2℃，部分路面與步道出現凍結。",
+    "ウェザーニュースが2026年12月10日08:10に発表した情報によると、札幌の今朝の積雪は31cmに達し、01:00から08:00までに4cm増えました。山間部では積雪が50cmを超え、朱鞠内では55cmに達しています。札幌の最低気温は-5.1℃、日中の予想最高気温は-2℃で、路面や歩道が凍結している所があります。",
+    "According to Weathernews at 08:10 on 10 December 2026, snow depth in Sapporo reached 31 cm this morning, including 4 cm of new snow between 01:00 and 08:00. Snow depth in mountain areas exceeded 50 cm, reaching 55 cm at Shumarinai. Sapporo's low was -5.1℃, with a forecast daytime high of -2℃, and roads and pavements were icy in places."
+  ],
+  "NEWS20261210CRead": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }
