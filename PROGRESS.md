@@ -88,3 +88,5 @@ BR-2026-073: Rusutsu three-mountain connection news in four languages (HB-699). 
 Muse-1210-05: news japan-language-requirements-b1-b2-2027 in four languages. Claude second review 2026-12-10 passed (fixes applied); Wan 2026-12-10「a,c,d,e 上新闻稿」; no program change.
 
 Muse-1210-06: news sapporo-snow-31cm-frozen-roads-20261210 in four languages. Claude second review 2026-12-10 passed (fixes applied); Wan 2026-12-10「a,c,d,e 上新闻稿」; no program change.
+
+Muse-1210-07: news taketomi-nft-stamp-rally-mahalo-shrimp-202612 in four languages. Claude second review 2026-12-10 passed (fixes applied); Wan 2026-12-10「a,c,d,e 上新闻稿」; no program change.
