@@ -98,3 +98,19 @@ HB-731 (BR-2026-074): news tedako-chatan-liner-weekend-bus-202612 in four langua
 HB-732 (BR-2026-075): news fukuyama-japanese-learning-subsidy-deadline-20261228 in four languages. Claude second review 2026-12-10 passed (no changes); Wan 2026-12-10「1,2,3 上新闻稿」; no program change.
 
 HB-733 (BR-2026-076): news niseko-hanazono-night-skiing-20261212 in four languages. Claude second review 2026-12-10 passed (no changes); Wan 2026-12-10「1,2,3 上新闻稿」; no program change.
+
+HB-775 Muse-1211-06: news japan-snow-conditions-honshu-paused-hokkaido-partial-20261209 in four languages. Claude second review 2026-12-11 passed; Wan 2026-12-11 ❤️ topic; only row-listed edits; no program change.
+
+HB-775 Muse-1211-07: news yomitan-illumi-banta-20261212 in four languages. Claude second review 2026-12-11 passed; Wan 2026-12-11 ❤️ topic; only row-listed edits; no program change.
+
+HB-775 Muse-1211-08: news tokyo-disneyland-disability-access-service-party-size in four languages. Claude second review 2026-12-11 passed; Wan 2026-12-11 ❤️ topic; only row-listed edits; no program change.
+
+HB-775 Muse-1211-09: news kumano-kodo-booking-request-48-hours in four languages. Claude second review 2026-12-11 passed; Wan 2026-12-11 ❤️ topic; only row-listed edits; no program change.
+
+HB-775 Muse-1211-11: news niseko-village-shin-mori-no-gondola-december-2026 in four languages. Claude second review 2026-12-11 passed; Wan 2026-12-11 ❤️ topic; only row-listed edits; no program change.
+
+HB-775 Muse-1211-12: news oishi-park-kawaguchiko-wheelchair-access in four languages. Claude second review 2026-12-11 passed; Wan 2026-12-11 ❤️ topic; only row-listed edits; no program change.
+
+HB-775 Muse-1211-14: news nozomi-all-reserved-new-year-2026-27 in four languages. Claude second review 2026-12-11 passed; Wan 2026-12-11 ❤️ topic; only row-listed edits; no program change.
+
+HB-775 BR-2026-077: news hokkaido-chuo-bus-winter-timetable-20261211 in four languages. Claude second review 2026-12-11 passed; Wan 2026-12-11 ❤️ topic; only row-listed edits; no program change.

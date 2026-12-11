@@ -1,5 +1,69 @@
 [
   {
+    "id": "NEWS20261211I",
+    "slug": "hokkaido-chuo-bus-winter-timetable-20261211",
+    "date": "2026.12.11",
+    "title": "NEWS20261211ITitle",
+    "description": "NEWS20261211IDesc",
+    "link": "NEWS20261211IRead"
+  },
+  {
+    "id": "NEWS20261211H",
+    "slug": "nozomi-all-reserved-new-year-2026-27",
+    "date": "2026.12.11",
+    "title": "NEWS20261211HTitle",
+    "description": "NEWS20261211HDesc",
+    "link": "NEWS20261211HRead"
+  },
+  {
+    "id": "NEWS20261211G",
+    "slug": "oishi-park-kawaguchiko-wheelchair-access",
+    "date": "2026.12.11",
+    "title": "NEWS20261211GTitle",
+    "description": "NEWS20261211GDesc",
+    "link": "NEWS20261211GRead"
+  },
+  {
+    "id": "NEWS20261211F",
+    "slug": "niseko-village-shin-mori-no-gondola-december-2026",
+    "date": "2026.12.11",
+    "title": "NEWS20261211FTitle",
+    "description": "NEWS20261211FDesc",
+    "link": "NEWS20261211FRead"
+  },
+  {
+    "id": "NEWS20261211D",
+    "slug": "kumano-kodo-booking-request-48-hours",
+    "date": "2026.12.11",
+    "title": "NEWS20261211DTitle",
+    "description": "NEWS20261211DDesc",
+    "link": "NEWS20261211DRead"
+  },
+  {
+    "id": "NEWS20261211C",
+    "slug": "tokyo-disneyland-disability-access-service-party-size",
+    "date": "2026.12.11",
+    "title": "NEWS20261211CTitle",
+    "description": "NEWS20261211CDesc",
+    "link": "NEWS20261211CRead"
+  },
+  {
+    "id": "NEWS20261211B",
+    "slug": "yomitan-illumi-banta-20261212",
+    "date": "2026.12.11",
+    "title": "NEWS20261211BTitle",
+    "description": "NEWS20261211BDesc",
+    "link": "NEWS20261211BRead"
+  },
+  {
+    "id": "NEWS20261211A",
+    "slug": "japan-snow-conditions-honshu-paused-hokkaido-partial-20261209",
+    "date": "2026.12.11",
+    "title": "NEWS20261211ATitle",
+    "description": "NEWS20261211ADesc",
+    "link": "NEWS20261211ARead"
+  },
+  {
     "id": "NEWS20261210H",
     "slug": "niseko-hanazono-night-skiing-20261212",
     "date": "2026.12.10",
