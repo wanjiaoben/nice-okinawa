@@ -1660,5 +1660,95 @@
     "閱讀",
     "読む",
     "Read"
+  ],
+  "NEWS20261212DTitle": [
+    "冲绳县2027年2月1日起征住宿税：每人每晚房费2%，上限2,000日元",
+    "沖繩縣2027年2月1日起徵住宿稅：每人每晚房費2%，上限JPY 2,000",
+    "沖縄県、2027年2月1日から宿泊税　1人1泊・素泊まり料金の2％、上限2,000円",
+    "Okinawa Lodging Tax Starts February 1, 2027: 2% of the Room Charge per Person per Night, Capped at JPY 2,000"
+  ],
+  "NEWS20261212DDesc": [
+    "冲绳县将从2027年2月1日起征收住宿税。税额按每人每晚计算，为不含餐房费的2%——早餐、活动费用和消费税不计入，房费先舍去千元以下的零头再计税；每人每晚上限2,000日元，即计税房费的上限为100,000日元。例如房费8,500日元，先按8,000日元计，税额为160日元。",
+    "沖繩縣將從2027年2月1日起徵收住宿稅。稅額按每人每晚計算，為不含餐房費的2%——早餐、活動費用和消費稅不計入，房費先捨去千元以下的零頭再計稅；每人每晚上限JPY 2,000，即計稅房費的上限為JPY 100,000。例如房費JPY 8,500，先按JPY 8,000計，稅額為JPY 160。",
+    "沖縄県は2027年2月1日から宿泊税を導入する。税額は1人1泊ごとに、素泊まり料金の2％である。朝食やアクティビティの料金、消費税は含まれず、料金は千円未満を切り捨てて計算する。上限は1人1泊2,000円で、課税対象となる料金の上限は100,000円に当たる。例えば料金が8,500円の場合、8,000円に対して課税され、税額は160円となる。",
+    "Okinawa Prefecture will introduce a lodging tax from February 1, 2027. The tax is charged per person per night at 2% of the room-only charge — breakfast, activities and consumption tax are excluded, and the room charge is first rounded down to the nearest JPY 1,000. The cap is JPY 2,000 per person per night, which corresponds to a taxable room charge of JPY 100,000. For example, a room charge of JPY 8,500 is taxed on JPY 8,000, giving a tax of JPY 160."
+  ],
+  "NEWS20261212DRead": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
+  ],
+  "NEWS20261212ETitle": [
+    "富士河口湖町2027年4月1日起征住宿税，每人每晚200日元，收费儿童也算",
+    "富士河口湖町2027年4月1日起徵住宿稅，每人每晚JPY 200，收費兒童也算",
+    "富士河口湖町、2027年4月1日から宿泊税を導入　1人1泊200円、有料の子どもも対象",
+    "Fujikawaguchiko Town to Levy JPY 200 Lodging Tax per Person per Night from April 1, 2027 — Paying Children Count Too"
+  ],
+  "NEWS20261212EDesc": [
+    "自2027年4月1日起，富士河口湖町将征收住宿税，税额为每人每晚200日元。征收对象不分年龄，凡是付住宿费住宿的人都要缴，儿童只要是收费住宿也同样计算。住宿税随住宿费一并付给住宿设施，具体的支付方式和时点因设施而异，预订时请留意各设施的说明。",
+    "自2027年4月1日起，富士河口湖町將徵收住宿稅，稅額為每人每晚JPY 200。徵收對象不分年齡，凡是付住宿費住宿的人都要繳，兒童只要是收費住宿也同樣計算。住宿稅隨住宿費一併付給住宿設施，具體的支付方式和時點因設施而異，預訂時請留意各設施的說明。",
+    "2027年4月1日から、富士河口湖町で宿泊税が導入される。税額は1人1泊につき200円で、年齢を問わず、宿泊料金を支払って宿泊する人が対象となる。子どもも、有料で宿泊する場合は対象に含まれる。宿泊税は宿泊料金とあわせて宿泊施設に支払うが、支払方法や時期は施設によって異なるため、予約時に各施設の案内を確認したい。",
+    "From April 1, 2027, Fujikawaguchiko Town will levy a lodging tax of JPY 200 per person per night. The tax applies regardless of age to anyone staying for a lodging fee, and children count too as long as their stay is charged. The tax is paid to the lodging facility together with the lodging fee; how and when it is collected varies by facility, so check the details when you book."
+  ],
+  "NEWS20261212ERead": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
+  ],
+  "NEWS20261212FTitle": [
+    "熊野御坊南海巴士申请约30年来首次上调票价，计划2027年2月25日实施",
+    "熊野御坊南海巴士申請約30年來首次上調票價，計劃2027年2月25日實施",
+    "熊野御坊南海バス、約30年ぶりの運賃改定を申請　2027年2月25日実施予定",
+    "Kumano Gobo Nankai Bus Applies for First Fare Rise in About 30 Years, Planned for February 25, 2027"
+  ],
+  "NEWS20261212FDesc": [
+    "熊野御坊南海巴士已于2026年10月21日向国土交通省近畿运输局申请变更上限票价。这是该公司自1997年以来约30年首次申请调价（消费税调整除外），计划于2027年2月25日实施，正式决定要等认可之后。对象为全部一般路线巴士，涵盖熊野与御坊区域，部分均一票价路线和自治体委托路线除外。",
+    "熊野御坊南海巴士已於2026年10月21日向國土交通省近畿運輸局申請變更上限票價。這是該公司自1997年以來約30年首次申請調價（消費稅調整除外），計劃於2027年2月25日實施，正式決定要等認可之後。對象為全部一般路線巴士，涵蓋熊野與御坊區域，部分均一票價路線和自治體委託路線除外。",
+    "熊野御坊南海バスは2026年10月21日、国土交通省近畿運輸局に上限運賃の変更認可を申請した。消費税率の変更に伴う改定を除き、1997年以来約30年ぶりの申請で、2027年2月25日の実施を予定している。正式な決定は認可後となる。対象は熊野・御坊両区域の一般路線バス全路線で、一部の均一運賃路線や自治体委託路線は除かれる。",
+    "Kumano Gobo Nankai Bus applied on October 21, 2026 to the Kinki Transport Bureau of the Ministry of Land, Infrastructure, Transport and Tourism for approval to revise its maximum fares. It is the company's first such application in about 30 years, since 1997, excluding consumption-tax adjustments. The new fares are planned to take effect on February 25, 2027, and will be formally decided once approval is granted. The application covers all regular route buses in the Kumano and Gobo areas, except some flat-fare routes and routes commissioned by local governments."
+  ],
+  "NEWS20261212FRead": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
+  ],
+  "NEWS20261212GTitle": [
+    "邮轮免税手续在日本最后一个港口办：宫古岛或那霸若是最后一港，回船前留出时间",
+    "郵輪免稅手續在日本最後一個港口辦：宮古島或那霸若是最後一港，回船前留出時間",
+    "クルーズ船の免税手続きは日本国内の最後の港で：帰船前に時間を残す",
+    "Cruise Tax-Free Procedures Happen at the Last Port in Japan: Leave Time Before Returning to the Ship"
+  ],
+  "NEWS20261212GDesc": [
+    "在日本买了免税品、坐邮轮离开的客人，要先分清自己是哪一种邮轮。海外出发的邮轮（日本国外发着クルーズ船），免税手续在日本国内最后一个港口办：托运行李前，用电子机台完成手续。也就是说，宫古岛或那霸若是这趟航程在日本的最后一港，包车路线就别排满，回船前要留出办手续的时间。",
+    "在日本買了免稅品、坐郵輪離開的客人，要先分清自己是哪一種郵輪。海外出發的郵輪（日本国外発着クルーズ船），免稅手續在日本國內最後一個港口辦：託運行李前，用電子機台完成手續。也就是說，宮古島或那霸若是這趟航程在日本的最後一港，包車路線就別排滿，回船前要留出辦手續的時間。",
+    "日本で免税品を買い、クルーズ船で出国する人は、まず自分の船がどちらの形かを確認したい。日本国外発着クルーズ船の場合、免税手続きは日本国内の最後の寄港地で、預け荷物を預ける前に電子キオスクで行う。つまり宮古島や那覇が日本で最後の港になる日は、貸切車コースを詰め込まず、帰船前に手続きの時間を残しておく必要がある。",
+    "Guests who bought tax-free goods in Japan and leave by cruise ship first need to know which kind of cruise they are on. For cruises departing from overseas (ships that start and end outside Japan), tax-free procedures are completed at the last port in Japan, using an electronic kiosk before checking in baggage. So if Miyakojima or Naha is the final Japanese port of the voyage, do not fill the private chartered day course to the brim — leave time for the procedure before returning to the ship."
+  ],
+  "NEWS20261212GRead": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
+  ],
+  "NEWS20261212HTitle": [
+    "首里城正殿线上没约到别直接放弃：当天可去广福门窗口问当日票，但有空位才卖",
+    "首里城正殿線上沒約到別直接放棄：當天可去廣福門窗口問當日票，但有空位才賣",
+    "首里城正殿、オンラインで取れなくても当日券の可能性：広福門の窓口で空きがある場合のみ",
+    "Shurijo Castle Main Hall Sold Out Online? Same-Day Tickets May Be at the Kofukumon Window — Only If Slots Remain"
+  ],
+  "NEWS20261212HDesc": [
+    "首里城正殿的入场是每30分钟一个指定时段的预约制。一位2026年12月到冲绳旅行的作者在个人博客里记录：线上预约没订到，但到了现场，在广福门（広福門）的售票窗口买到了正殿当日票。",
+    "首里城正殿的入場是每30分鐘一個指定時段的預約制。一位2026年12月到沖繩旅行的作者在個人部落格裡記錄：線上預約沒訂到，但到了現場，在廣福門（広福門）的售票窗口買到了正殿當日票。",
+    "首里城正殿への入場は、30分ごとの指定時間枠による予約制である。2026年12月に沖縄を旅行したブロガーは、オンライン予約が取れなかったものの、現地の広福門のチケット窓口で正殿の当日券を購入できたと記録している。",
+    "Entry to the Shurijo Castle main hall works on reserved time slots, one every 30 minutes. A traveller who visited Okinawa in December 2026 recorded on a personal blog that, after failing to book online, they were able to buy a same-day main hall ticket at the ticket window by Kofukumon Gate (広福門) on site."
+  ],
+  "NEWS20261212HRead": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }

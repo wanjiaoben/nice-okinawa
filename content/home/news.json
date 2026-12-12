@@ -1,5 +1,45 @@
 [
   {
+    "id": "NEWS20261212H",
+    "slug": "shurijo-main-hall-same-day-window-ticket-20261212",
+    "date": "2026.12.12",
+    "title": "NEWS20261212HTitle",
+    "description": "NEWS20261212HDesc",
+    "link": "NEWS20261212HRead"
+  },
+  {
+    "id": "NEWS20261212G",
+    "slug": "cruise-tax-free-last-port-japan-20261212",
+    "date": "2026.12.12",
+    "title": "NEWS20261212GTitle",
+    "description": "NEWS20261212GDesc",
+    "link": "NEWS20261212GRead"
+  },
+  {
+    "id": "NEWS20261212F",
+    "slug": "kumano-gobo-nankai-bus-fare-application-20270225",
+    "date": "2026.12.12",
+    "title": "NEWS20261212FTitle",
+    "description": "NEWS20261212FDesc",
+    "link": "NEWS20261212FRead"
+  },
+  {
+    "id": "NEWS20261212E",
+    "slug": "fujikawaguchiko-lodging-tax-2027-04-01",
+    "date": "2026.12.12",
+    "title": "NEWS20261212ETitle",
+    "description": "NEWS20261212EDesc",
+    "link": "NEWS20261212ERead"
+  },
+  {
+    "id": "NEWS20261212D",
+    "slug": "okinawa-lodging-tax-2027-02-01",
+    "date": "2026.12.12",
+    "title": "NEWS20261212DTitle",
+    "description": "NEWS20261212DDesc",
+    "link": "NEWS20261212DRead"
+  },
+  {
     "id": "NEWS20261212C",
     "slug": "okinawa-mice-strategy-consultation-20261209",
     "date": "2026.12.12",
