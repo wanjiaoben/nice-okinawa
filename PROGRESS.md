@@ -122,3 +122,4 @@ HB-804 Muse-1212-10: news shurijo-shimajima-geinou-festival-20261212 in four lan
 HB-806 BR-2026-078: news okinawa-mice-strategy-consultation-20261209 in four languages. Claude second review 2026-12-12 passed (no changes); no program change.
 
 HB-816 Muse-1212-31/32/33/35/36: news okinawa-lodging-tax-2027-02-01, fujikawaguchiko-lodging-tax-2027-04-01, kumano-gobo-nankai-bus-fare-application-20270225, cruise-tax-free-last-port-japan-20261212, shurijo-main-hall-same-day-window-ticket-20261212 in four languages. Claude second review 2026-12-12 passed (no changes); news k not published per row; no program change.
+HB-817 Muse-1212-12/13: news hokkaido-snow-asahidake-niseko-honshu-delays-20261211 (Nice Okinawa), delica-space-gear-december-2001-25-years-us-import (CATALINA JAPAN K.K.) in four languages. Claude second review 2026-12-12 passed; no program change.
