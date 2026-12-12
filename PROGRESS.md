@@ -118,3 +118,5 @@ HB-775 BR-2026-077: news hokkaido-chuo-bus-winter-timetable-20261211 in four lan
 HB-804 Muse-1212-15: news kumejima-fair-naha-20261212 in four languages. Claude second review 2026-12-12 passed; opening-ceremony sentence removed in all four languages and the first two Japanese paragraphs replaced as listed in the row; no program change.
 
 HB-804 Muse-1212-10: news shurijo-shimajima-geinou-festival-20261212 in four languages. Claude second review 2026-12-12 passed (no changes); no program change.
+
+HB-806 BR-2026-078: news okinawa-mice-strategy-consultation-20261209 in four languages. Claude second review 2026-12-12 passed (no changes); no program change.
