@@ -1,5 +1,21 @@
 [
   {
+    "id": "NEWS20261212A",
+    "slug": "shurijo-shimajima-geinou-festival-20261212",
+    "date": "2026.12.12",
+    "title": "NEWS20261212ATitle",
+    "description": "NEWS20261212ADesc",
+    "link": "NEWS20261212ARead"
+  },
+  {
+    "id": "NEWS20261212B",
+    "slug": "kumejima-fair-naha-20261212",
+    "date": "2026.12.12",
+    "title": "NEWS20261212BTitle",
+    "description": "NEWS20261212BDesc",
+    "link": "NEWS20261212BRead"
+  },
+  {
     "id": "NEWS20261211I",
     "slug": "hokkaido-chuo-bus-winter-timetable-20261211",
     "date": "2026.12.11",
