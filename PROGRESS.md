@@ -125,3 +125,5 @@ HB-816 Muse-1212-31/32/33/35/36: news okinawa-lodging-tax-2027-02-01, fujikawagu
 HB-817 Muse-1212-12/13: news hokkaido-snow-asahidake-niseko-honshu-delays-20261211 (Nice Okinawa), delica-space-gear-december-2001-25-years-us-import (CATALINA JAPAN K.K.) in four languages. Claude second review 2026-12-12 passed; no program change.
 
 Muse-1213-23: six four-language news candidates, second-review corrections applied; homepage record bound 60→100 to retain all 65 records. Candidate only; not published.
+
+Muse-1214-WHALE10: approved four-language whale articles / snorkel cards; row839 v3 corrections applied. No program, payment or customer data changes. Publication pending verification.
