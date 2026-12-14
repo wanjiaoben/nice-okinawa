@@ -5,3 +5,6 @@ Six news articles (n/o/p/q/s/u) in four languages, with source and second-review
 
 ## 2026-12-14 · Muse-1214-WHALE10
 本批四语新闻内容候选；按839 v3二审改文。未使用照片，无程序或客户数据变更；待实际发布核验。
+
+## BR-2026-079 · 2026-12-14
+已审定新闻及既有入口候选；无程序或支付变更，待发布核验。

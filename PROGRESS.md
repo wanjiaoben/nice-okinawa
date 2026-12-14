@@ -127,3 +127,5 @@ HB-817 Muse-1212-12/13: news hokkaido-snow-asahidake-niseko-honshu-delays-202612
 Muse-1213-23: six four-language news candidates, second-review corrections applied; homepage record bound 60→100 to retain all 65 records. Candidate only; not published.
 
 Muse-1214-WHALE10: approved four-language whale articles / snorkel cards; row839 v3 corrections applied. No program, payment or customer data changes. Publication pending verification.
+
+BR-2026-079: approved provider-training news in four languages; row721 v2 independent second review passed; content only, publication pending verification.
