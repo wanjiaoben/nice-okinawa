@@ -2092,5 +2092,23 @@
     "閱讀",
     "読む",
     "Read"
+  ],
+  "br2026080Title": [
+    "二世古雪季安全提醒：先查当日山门，不把旧雪况当通行许可",
+    "二世古雪季安全提醒：先查當日山門，別把舊雪況當通行許可",
+    "ニセコの雪季安全情報　過去の積雪情報ではなく、当日のゲート状況を確認",
+    "Niseko ski-season safety: check today's gates, not yesterday's snow report"
+  ],
+  "br2026080Desc": [
+    "二世古本雪季雪崩信息于12月12日启动。首号公告指出，积雪不足，山门尚不能开放。[1] 12月13日第2号继续提醒：场外灌木尚未被雪覆盖，不具备滑行条件，山门仍在等待积雪条件。[2]",
+    "二世古本雪季雪崩資訊於12月12日啟動。首號公告指出，積雪不足，山門尚不能開放。[1] 12月13日第2號繼續提醒：場外灌木尚未被雪覆蓋，不具備滑行條件，山門仍在等待積雪條件。[2]",
+    "今シーズンのニセコ雪崩情報は12月12日に始まりました。第1号では、雪不足で各ゲートを開けられないと案内されています。[1] 12月13日の第2号も、コース外の藪が雪に埋まっておらず滑走できないこと、ゲートの設置は積雪待ちであることを伝えています。[2]",
+    "Niseko's seasonal avalanche reports began on December 12. The first report said insufficient snow prevented gates from opening.[1] Report No.2, dated December 13, says uncovered vegetation still prevents off-piste skiing and gate installation awaits more snow.[2]"
+  ],
+  "br2026080Read": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }
