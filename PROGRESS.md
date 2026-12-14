@@ -131,3 +131,5 @@ Muse-1214-WHALE10: approved four-language whale articles / snorkel cards; row839
 BR-2026-079: approved provider-training news in four languages; row721 v2 independent second review passed; content only, publication pending verification.
 
 BR-2026-080: approved four-language Niseko safety article, row722 v2 independent second review passed; December 14 official report checked, historical December 12–13 dates retained. Content only.
+
+BR-2026-081: approved four-language Sapporo ski transport article; row818 v2 independent second review passed. December 14 official/operator dates and one-way bus-only prices checked. Content only.
