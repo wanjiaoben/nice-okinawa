@@ -2,3 +2,6 @@
 
 ## 2026-12-13 Muse-1213-23
 Six news articles (n/o/p/q/s/u) in four languages, with source and second-review corrections; r/t excluded. Existing 59 records preserved, total 65. Existing news list capacity extended from 60 to 100; all schema/identity checks retained. Local build, existing homepage tests, full-text/SEO checks pass. Candidate only; not published. Full report: /Users/jiajia/repos/Muse-1213-23/REPORT.md.
+
+## 2026-12-14 · Muse-1214-WHALE10
+本批四语新闻内容候选；按839 v3二审改文。未使用照片，无程序或客户数据变更；待实际发布核验。
