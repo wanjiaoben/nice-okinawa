@@ -137,3 +137,5 @@ BR-2026-081: approved four-language Sapporo ski transport article; row818 v2 ind
 Muse-1215-12: Four-language Hirafu snow update. December 14 report and December 15 official figures separated; unverified forecasts/reopening dates removed. Wan approval recorded in handoff J; news content only, publication pending verification.
 
 Muse-1215-14: Four-language OPC news; survey scope and observer estimate retained; English grammar correction applied. Wan approval recorded in handoff J; news content only, publication pending verification.
+
+Muse-1215-16: Four-language Chura-shima Air Festa recap; reviewed Chinese wording applied; event facts attributed to the on-site report. Wan approval recorded in handoff J; news content only, publication pending verification.
