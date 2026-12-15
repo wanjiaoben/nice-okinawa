@@ -139,3 +139,5 @@ Muse-1215-12: Four-language Hirafu snow update. December 14 report and December 
 Muse-1215-14: Four-language OPC news; survey scope and observer estimate retained; English grammar correction applied. Wan approval recorded in handoff J; news content only, publication pending verification.
 
 Muse-1215-16: Four-language Chura-shima Air Festa recap; reviewed Chinese wording applied; event facts attributed to the on-site report. Wan approval recorded in handoff J; news content only, publication pending verification.
+
+GPT-20261215-NEWS809-repos: Four-language BOOK809-NEWS v1 announcement, exact approved text; submitted for review, planned tax-inclusive price and exclusivity conditions retained. No unverified product or internal links. Wan approval recorded in handoff J; news content only, publication pending verification.
