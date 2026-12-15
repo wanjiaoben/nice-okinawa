@@ -135,3 +135,5 @@ BR-2026-080: approved four-language Niseko safety article, row722 v2 independent
 BR-2026-081: approved four-language Sapporo ski transport article; row818 v2 independent second review passed. December 14 official/operator dates and one-way bus-only prices checked. Content only.
 
 Muse-1215-12: Four-language Hirafu snow update. December 14 report and December 15 official figures separated; unverified forecasts/reopening dates removed. Wan approval recorded in handoff J; news content only, publication pending verification.
+
+Muse-1215-14: Four-language OPC news; survey scope and observer estimate retained; English grammar correction applied. Wan approval recorded in handoff J; news content only, publication pending verification.
