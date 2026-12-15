@@ -2146,5 +2146,23 @@
     "閱讀",
     "読む",
     "Read"
+  ],
+  "muse121514Title": [
+    "一人公司在中国扩张：AI 智能体干团队的活，52.4% 还在验证有没有人买",
+    "一人公司在中國擴張：AI 智能體幹團隊的活，52.4% 還在驗證有沒有人買",
+    "中国で広がる一人会社：AIエージェントがチームの仕事を担い、52.4%は「買う人がいるか」の検証段階",
+    "One-Person Companies Expand in China: AI Agents Do a Team's Work, While 52.4% Are Still Checking Whether Anyone Will Buy"
+  ],
+  "muse121514Desc": [
+    "在中国，一人公司有了个名字叫 OPC：一位创始人，有时加两三名帮手，写代码、做设计、回客服、记账这些原来要一个团队的活，交给 AI 智能体。据 Ruocco 12月14日的报道，中国为这类创始人建的 OPC 社区从2026年3月的约90个，增至8月底的800多个，覆盖94个城市；地方政府用免费办公室、免租金、补贴甚至分担算力账单来抢人。",
+    "在中國，一人公司有了個名字叫 OPC：一位創始人，有時加兩三名幫手，寫程式、做設計、回客服、記帳這些原來要一個團隊的活，交給 AI 智能體。據 Ruocco 12月14日的報道，中國為這類創始人建的 OPC 社區從2026年3月的約90個，增至8月底的800多個，覆蓋94個城市；地方政府用免費辦公室、免租金、補貼甚至分擔算力帳單來搶人。",
+    "中国では一人会社にOPCという名前が付いている。創業者1人、場合によっては2〜3人の手伝いがいて、コード、デザイン、カスタマーサービス、経理といった、かつてチームが必要だった仕事をAIエージェントに任せる形である。Ruoccoの12月14日の報道によると、こうした創業者のために作られたOPCコミュニティは2026年3月の約90か所から8月末には800か所以上、94都市に広がり、地方政府は無料オフィス、家賃免除、補助金、さらには計算資源の費用負担まで持ち出して誘致を競っている。",
+    "In China, the one-person company has a name: OPC. One founder, sometimes with two or three helpers, hands the work that used to need a whole team — code, design, customer service, bookkeeping — to AI agents. Ruocco reported on December 14 that the OPC communities built for such founders grew from around 90 in March 2026 to more than 800 by the end of August, across 94 cities, with local governments competing through free offices, waived rent, grants and even help with the computing bill."
+  ],
+  "muse121514Read": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }
