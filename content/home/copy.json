@@ -2272,5 +2272,23 @@
     "閱讀",
     "読む",
     "Read"
+  ],
+  "br088Title": [
+    "日本入管为什么重视企业的税务记录？从2027年材料调整看工作签证的审查逻辑",
+    "日本入管為什麼重視企業的稅務紀錄？從2027年文件調整看工作簽證的審查邏輯",
+    "なぜ入管は企業の税務記録を重視するのか――2027年の提出書類変更から考える就労資格の審査",
+    "Why Japan's Immigration Agency Looks at Employers' Tax Records: What the 2027 Documentation Change Tells Us"
+  ],
+  "br088Desc": [
+    "2027年起，日本部分工作类在留资格申请的企业证明材料将发生调整。日本出入国在留管理厅于2026年12月15日公布相关过渡安排。我们关注的不只是材料清单换了什么，更是这些材料能够证明什么，以及企业和外国员工该如何准备。",
+    "2027年起，日本部分工作類在留資格申請的企業證明文件將有所調整。日本出入國在留管理廳於2026年12月15日公布相關過渡安排。我們關注的不只是文件清單有何變動，更是這些文件能夠證明什麼，以及企業與外國員工應如何準備。",
+    "2027年から、日本の一部の就労系在留資格の申請で、所属機関に関する提出書類の取扱いが変わります。出入国在留管理庁は2026年12月15日に経過的な取扱いを公表しました。私たちは、書類の変更点だけでなく、その書類が何を裏付けるのか、企業と外国人従業員が何を準備すべきかに注目しています。",
+    "From 2027, the documentation used to establish an employer's category for certain Japanese work-related residence applications will change. Japan's Immigration Services Agency announced transitional arrangements on December 15, 2026. We are interested not only in which documents will change, but also in what those documents establish and how employers and foreign employees can prepare."
+  ],
+  "br088Read": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }

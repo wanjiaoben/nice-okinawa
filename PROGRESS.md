@@ -149,3 +149,5 @@ BR-2026-085: GPT v1 four-language news; independently reviewed by CC against off
 BR-2026-086: GPT v1 four-language news; independently reviewed by CC against official Naha Airport notice on 2026-12-16. Wan approved this selected story. Existing content channels only.
 
 Muse-1216-04: Muse v2, GPT v3 review and CC official-source/four-language checks; Wan approved. Added parking peak-period exclusion and standalone resident spa bathing tax as instructed. Website only.
+
+BR-2026-088: GPT v1 four-language news; independently reviewed by CC against official Immigration Services Agency category notice and National Tax Agency sources on 2026-12-16. Wan approved this selected story. Existing content channels only.
