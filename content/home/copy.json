@@ -2200,5 +2200,23 @@
     "閱讀",
     "読む",
     "Read"
+  ],
+  "br2026083Title": [
+    "BJT 明年 4 月改用 100–1000 分，题型不变",
+    "BJT 明年 4 月改用 100–1000 分，題型不變",
+    "BJT、2027年4月から100～1000点に　出題形式は変更なし",
+    "BJT moves to a 100–1,000 score scale in April 2027; test format stays the same"
+  ],
+  "br2026083Desc": [
+    "日本汉字能力检定协会 12 月 15 日公告：从 2027 年 4 月 1 日起，BJT 商务日语能力测试的正式成绩将从 0–800 分改为 100–1000 分。J5 到 J1+ 的分数线也会调整，成绩认定书将新增日本《日语教育参照框架》的等级。新分数线预计 2027 年 3 月公布。",
+    "日本漢字能力檢定協會 12 月 15 日公告：從 2027 年 4 月 1 日起，BJT 商務日語能力測驗的正式成績將從 0–800 分改為 100–1000 分。J5 至 J1+ 的分數門檻也會調整，成績認定書將新增日本《日語教育參照架構》的能力等級。新的分數門檻預計於 2027 年 3 月公布。",
+    "日本漢字能力検定協会は12月15日、2027年4月1日以降に実施するBJTビジネス日本語能力テストのスコアを、従来の0～800点から100～1000点に変更すると発表しました。J5からJ1+までの境界スコアが変わり、成績認定書には「日本語教育の参照枠」に基づく日本語能力の熟達度も記載されます。新しい境界スコアは2027年3月ごろに公表される予定です。",
+    "On December 15, the Japan Kanji Aptitude Testing Foundation announced that BJT Business Japanese Proficiency Tests taken from April 1, 2027, will be scored on a scale of 100 to 1,000 instead of 0 to 800. The score thresholds for levels J5 through J1+ will change, and the official certificate will also show a proficiency level under Japan’s Reference Framework for Japanese Language Education. The new thresholds are expected around March 2027."
+  ],
+  "br2026083Read": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }

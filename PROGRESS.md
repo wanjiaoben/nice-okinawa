@@ -141,3 +141,5 @@ Muse-1215-14: Four-language OPC news; survey scope and observer estimate retaine
 Muse-1215-16: Four-language Chura-shima Air Festa recap; reviewed Chinese wording applied; event facts attributed to the on-site report. Wan approval recorded in handoff J; news content only, publication pending verification.
 
 GPT-20261215-NEWS809-repos: Four-language BOOK809-NEWS v1 announcement, exact approved text; submitted for review, planned tax-inclusive price and exclusivity conditions retained. No unverified product or internal links. Wan approval recorded in handoff J; news content only, publication pending verification.
+
+BR-2026-083: Approved four-language BJT April 2027 score-scale announcement; official source independently checked, exact approved text and old news retained. Content only; publication pending verification.
