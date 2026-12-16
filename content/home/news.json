@@ -48,22 +48,6 @@
     "link": "br2026081Read"
   },
   {
-    "id": "br2026080",
-    "slug": "niseko-avalanche-information-gate-safety-20261213",
-    "date": "2026.12.13",
-    "title": "br2026080Title",
-    "description": "br2026080Desc",
-    "link": "br2026080Read"
-  },
-  {
-    "id": "br2026079",
-    "slug": "okinawa-foreign-resident-vocational-training-2027",
-    "date": "2026.12.13",
-    "title": "br2026079Title",
-    "description": "br2026079Desc",
-    "link": "br2026079Read"
-  },
-  {
     "id": "muse1214whale10",
     "slug": "humpback-whale-why-ow-2027",
     "date": "2026.12.14",
@@ -142,6 +126,22 @@
     "title": "muse1214whale01Title",
     "description": "muse1214whale01Desc",
     "link": "muse1214whale01Read"
+  },
+  {
+    "id": "br2026080",
+    "slug": "niseko-avalanche-information-gate-safety-20261213",
+    "date": "2026.12.13",
+    "title": "br2026080Title",
+    "description": "br2026080Desc",
+    "link": "br2026080Read"
+  },
+  {
+    "id": "br2026079",
+    "slug": "okinawa-foreign-resident-vocational-training-2027",
+    "date": "2026.12.13",
+    "title": "br2026079Title",
+    "description": "br2026079Desc",
+    "link": "br2026079Read"
   },
   {
     "id": "muse121323u",
@@ -272,6 +272,38 @@
     "link": "NEWS20261212BRead"
   },
   {
+    "id": "gpt1216r3",
+    "slug": "permanent-residence-b1-japanese-april-2027",
+    "date": "2026.12.12",
+    "title": "gpt1216r3Title",
+    "description": "gpt1216r3Desc",
+    "link": "gpt1216r3Read"
+  },
+  {
+    "id": "gpt1216r67",
+    "slug": "jlpt-japan-registration-closed-early-again-20261212",
+    "date": "2026.12.12",
+    "title": "gpt1216r67Title",
+    "description": "gpt1216r67Desc",
+    "link": "gpt1216r67Read"
+  },
+  {
+    "id": "gpt1216r68",
+    "slug": "jlpt-december-2026-results-late-january-address-deadline",
+    "date": "2026.12.12",
+    "title": "gpt1216r68Title",
+    "description": "gpt1216r68Desc",
+    "link": "gpt1216r68Read"
+  },
+  {
+    "id": "gpt1216r69",
+    "slug": "openrouter-state-of-ai-2026-token-costs",
+    "date": "2026.12.12",
+    "title": "gpt1216r69Title",
+    "description": "gpt1216r69Desc",
+    "link": "gpt1216r69Read"
+  },
+  {
     "id": "NEWS20261211I",
     "slug": "hokkaido-chuo-bus-winter-timetable-20261211",
     "date": "2026.12.11",
@@ -336,6 +368,22 @@
     "link": "NEWS20261211ARead"
   },
   {
+    "id": "gpt1216r65",
+    "slug": "jlpt-certificate-reissue-online-form-20261211",
+    "date": "2026.12.11",
+    "title": "gpt1216r65Title",
+    "description": "gpt1216r65Desc",
+    "link": "gpt1216r65Read"
+  },
+  {
+    "id": "gpt1216r66",
+    "slug": "jlpt-n2-december-2026-answer-key-20261211",
+    "date": "2026.12.11",
+    "title": "gpt1216r66Title",
+    "description": "gpt1216r66Desc",
+    "link": "gpt1216r66Read"
+  },
+  {
     "id": "NEWS20261210H",
     "slug": "niseko-hanazono-night-skiing-20261212",
     "date": "2026.12.10",
@@ -392,6 +440,14 @@
     "link": "NEWS20261210ARead"
   },
   {
+    "id": "gpt1216r64",
+    "slug": "bjt-vocabulary-amazon-bestseller-no1-20261210",
+    "date": "2026.12.10",
+    "title": "gpt1216r64Title",
+    "description": "gpt1216r64Desc",
+    "link": "gpt1216r64Read"
+  },
+  {
     "id": "BR2026073",
     "slug": "rusutsu-three-mountains-connected-december-2026",
     "date": "2026.12.09",
@@ -438,6 +494,14 @@
     "title": "NEWS20261208ATitle",
     "description": "NEWS20261208ADesc",
     "link": "NEWS20261208ARead"
+  },
+  {
+    "id": "gpt1216r63",
+    "slug": "ami-otsuka-ai-side-hustle-2026",
+    "date": "2026.12.08",
+    "title": "gpt1216r63Title",
+    "description": "gpt1216r63Desc",
+    "link": "gpt1216r63Read"
   },
   {
     "id": "BR2026070",
