@@ -143,3 +143,5 @@ Muse-1215-16: Four-language Chura-shima Air Festa recap; reviewed Chinese wordin
 GPT-20261215-NEWS809-repos: Four-language BOOK809-NEWS v1 announcement, exact approved text; submitted for review, planned tax-inclusive price and exclusivity conditions retained. No unverified product or internal links. Wan approval recorded in handoff J; news content only, publication pending verification.
 
 BR-2026-083: Approved four-language BJT April 2027 score-scale announcement; official source independently checked, exact approved text and old news retained. Content only; publication pending verification.
+
+BR-2026-084: GPT v1 four-language news; CC independent official-source/language review 2026-12-16 passed. Wan approved all four selected briefing news. Existing content channels only; no program changes.

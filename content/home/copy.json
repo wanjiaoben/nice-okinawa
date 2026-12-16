@@ -2218,5 +2218,23 @@
     "閱讀",
     "読む",
     "Read"
+  ],
+  "br084Title": [
+    "2027年日本工作类在留申请材料调整：企业需要准备哪一年的税务资料？",
+    "2027年日本工作類在留申請文件調整：企業需要準備哪一年的稅務資料？",
+    "2027年の就労系在留資格申請：所属機関のカテゴリー審査資料はどう変わる？",
+    "Japan’s 2027 work-related residence applications: Which employer tax documents will be needed?"
+  ],
+  "br084Desc": [
+    "日本出入国在留管理厅于2026年12月15日公布，2027年1月起，部分在留资格申请的所属机构类别审查将暂时采用新的证明材料。此举的直接原因是税务申报制度调整，并非公布了新的签证收入门槛。",
+    "日本出入國在留管理廳於2026年12月15日公布，2027年1月起，部分在留資格申請的所屬機構類別審查將暫時採用新的證明文件。直接原因是稅務申報制度調整，並非公布了新的簽證收入門檻。",
+    "出入国在留管理庁は2026年12月15日、一部の在留資格について、2027年1月から所属機関のカテゴリー審査に用いる資料を当面変更すると発表しました。直接の理由は税務上の提出手続の変更であり、新たな在留資格の収入要件を発表したものではありません。",
+    "On December 15, 2026, Japan’s Immigration Services Agency announced interim changes to the documents used to classify sponsoring organizations for certain residence applications from January 2027. The immediate reason is a change to tax filing procedures; the notice does not introduce a new visa income threshold."
+  ],
+  "br084Read": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }
