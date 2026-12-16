@@ -2218,5 +2218,23 @@
     "閱讀",
     "読む",
     "Read"
+  ],
+  "br085Title": [
+    "12月JLPT考后提醒：12月25日前核对成绩通知书邮寄地址",
+    "12月JLPT考後提醒：12月25日前核對成績通知書郵寄地址",
+    "12月JLPT受験後のご案内：結果通知書の送付先変更は12月25日まで",
+    "December 2026 JLPT: Check your results mailing address by December 25"
+  ],
+  "br085Desc": [
+    "2026年第二次日本语能力考试（JLPT）已于12月6日举行。日本国际教育支援协会（JEES）通知，日本国内场考生的纸质合否结果通知书预计于2027年2月下旬寄出。",
+    "2026年第二次日本語能力試驗（JLPT）已於12月6日舉行。日本國際教育支援協會（JEES）通知，日本國內場考生的紙本合否結果通知書預計於2027年2月下旬寄出。",
+    "2026年第2回日本語能力試験（JLPT）は12月6日に実施されました。日本国際教育支援協会（JEES）によると、日本国内の受験者への紙の合否結果通知書は2027年2月下旬に発送予定です。",
+    "The second Japanese-Language Proficiency Test (JLPT) of 2026 took place on December 6. Japan Educational Exchanges and Services (JEES) says that paper results notices for test takers in Japan are expected to be mailed in late February 2027."
+  ],
+  "br085Read": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }
