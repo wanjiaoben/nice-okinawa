@@ -2236,5 +2236,23 @@
     "閱讀",
     "読む",
     "Read"
+  ],
+  "br086Title": [
+    "冲绳跨年旅行提醒：12月27日至1月3日那霸机场停车预计拥挤",
+    "沖繩跨年旅遊提醒：12月27日至1月3日那霸機場停車預計擁擠",
+    "沖縄の年末年始旅行：12月27日～1月3日は那覇空港の駐車場混雑にご注意",
+    "Okinawa holiday travel: Heavy parking congestion expected at Naha Airport from December 27 to January 3"
+  ],
+  "br086Desc": [
+    "那霸机场旅客航站楼于2026年12月11日发布通知，预计2026年12月27日至2027年1月3日机场停车场非常拥挤。计划这段时间赴冲绳旅行、接送亲友或还车的旅客，建议提前预留交通时间。",
+    "那霸機場旅客航廈於2026年12月11日發布通知，預計2026年12月27日至2027年1月3日機場停車場將非常擁擠。計畫於這段期間到沖繩旅遊、接送親友或還車的旅客，建議提前預留交通時間。",
+    "那覇空港旅客ターミナルビルは2026年12月11日、2026年12月27日から2027年1月3日まで、空港駐車場の大幅な混雑が見込まれると案内しました。この期間に沖縄へ旅行する方、送迎やレンタカー返却を予定する方は、移動時間に余裕を持って計画しましょう。",
+    "On December 11, 2026, Naha Airport’s passenger terminal announced that its parking facilities are expected to be extremely busy between December 27, 2026, and January 3, 2027. Travelers visiting Okinawa, meeting family or returning rental cars during this period should allow extra travel time."
+  ],
+  "br086Read": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }
