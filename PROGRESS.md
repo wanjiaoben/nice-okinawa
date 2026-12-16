@@ -145,3 +145,5 @@ GPT-20261215-NEWS809-repos: Four-language BOOK809-NEWS v1 announcement, exact ap
 BR-2026-083: Approved four-language BJT April 2027 score-scale announcement; official source independently checked, exact approved text and old news retained. Content only; publication pending verification.
 
 BR-2026-085: GPT v1 four-language news; independently reviewed by CC against official JEES notice on 2026-12-16. Wan approved this selected story. Existing content channels only.
+
+BR-2026-086: GPT v1 four-language news; independently reviewed by CC against official Naha Airport notice on 2026-12-16. Wan approved this selected story. Existing content channels only.
