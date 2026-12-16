@@ -155,3 +155,5 @@ BR-2026-088: GPT v1 four-language news; independently reviewed by CC against off
 Muse-1216-03: Zamami GPS marine-safety news v4, four languages; GPT second review 2026-12-16 and CC original article paragraphs 2/3 verified. Wan approved website only. No SNS or program change.
 
 Muse-1215-15: reviewed four-language B2 proof news; official sources rechecked 2026-12-16. Wan approval retained in handoff J. Absorbs Muse-1215-06; no duplicate af article or program change.
+
+Muse-1215-13: Approved December US 25-year rule article, four languages; exact build-date qualification and independent EPA/customs conditions retained. Content only; publication verification pending.
