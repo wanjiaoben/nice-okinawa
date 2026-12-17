@@ -14,3 +14,5 @@ BR-2026-080 · 2026-12-14：已审定二世古安全新闻及既有入口候选�
 
 
 BR-2026-081 · 2026-12-14：已审定札幌共乘/滑雪巴士新闻及既有卡片候选；官方与运营页面日期、单程巴士票价已复核。仅内容，无程序/支付/预授权变更，待公网核验。
+
+HB-848 (2026-12-17): B content. Approved four-language news BR-2026-089–092 for this site’s assigned subset; Claude second review passed in HB-848 v1. Wan「新闻稿两条和灵感两条都上」. Exact approved body/title/byline/source; existing news retained; no runtime/payment/customer-data change. Publication pending verification.
