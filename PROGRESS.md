@@ -159,3 +159,5 @@ Muse-1215-15: reviewed four-language B2 proof news; official sources rechecked 2
 Muse-1215-13: Approved December US 25-year rule article, four languages; exact build-date qualification and independent EPA/customs conditions retained. Content only; publication verification pending.
 
 HB-848 (2026-12-17): B content. Approved four-language news BR-2026-089–092 for this site’s assigned subset; Claude second review passed in HB-848 v1. Wan「新闻稿两条和灵感两条都上」. Exact approved body/title/byline/source; existing news retained; no runtime/payment/customer-data change. Publication pending verification.
+
+- HB-869｜新增 /privacy/whatsapp/，中英文逐字采用已批准隐私说明；只加独立页面，导航、页脚及既有页面不变。
