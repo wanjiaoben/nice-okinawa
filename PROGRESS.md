@@ -167,3 +167,5 @@ HB-890 (2026-12-18): B content. Approved BR-2026-094–097 assigned subset, four
 HB-909 (2026-12-18): Approved v5 teacher examination news in four languages, HB-908 three reviews passed with two wording alignments. Only approved redacted certificate. No claim of completed registration; no other news or program changes. Wan 15:22 approved publication.
 
 HB-915: correct only the diesel eligibility sentence in four Delica news translations and the Chinese source; November builds already qualify, December builds reach 25 on their individual manufacture dates.
+
+HB-913: add the existing main-site analytics beacon once to all 402 four-language news detail pages and the existing article renderer; preserve all article text and layout. Browser acceptance uses task-scoped UTM markers and removes only its own events.
