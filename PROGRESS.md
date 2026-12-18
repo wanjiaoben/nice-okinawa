@@ -165,3 +165,5 @@ HB-848 (2026-12-17): B content. Approved four-language news BR-2026-089–092 fo
 HB-890 (2026-12-18): B content. Approved BR-2026-094–097 assigned subset, four languages. Wan「2345上新闻」; Claude HB-890 v1 reviewed exact Docs and authorized direct publication. Existing news retained; no program/payment/booking/entitlement/mail change. Publication pending verification.
 
 HB-909 (2026-12-18): Approved v5 teacher examination news in four languages, HB-908 three reviews passed with two wording alignments. Only approved redacted certificate. No claim of completed registration; no other news or program changes. Wan 15:22 approved publication.
+
+HB-915: correct only the diesel eligibility sentence in four Delica news translations and the Chinese source; November builds already qualify, December builds reach 25 on their individual manufacture dates.
