@@ -161,3 +161,5 @@ Muse-1215-13: Approved December US 25-year rule article, four languages; exact b
 HB-848 (2026-12-17): B content. Approved four-language news BR-2026-089–092 for this site’s assigned subset; Claude second review passed in HB-848 v1. Wan「新闻稿两条和灵感两条都上」. Exact approved body/title/byline/source; existing news retained; no runtime/payment/customer-data change. Publication pending verification.
 
 - HB-869｜新增 /privacy/whatsapp/，中英文逐字采用已批准隐私说明；只加独立页面，导航、页脚及既有页面不变。
+
+HB-890 (2026-12-18): B content. Approved BR-2026-094–097 assigned subset, four languages. Wan「2345上新闻」; Claude HB-890 v1 reviewed exact Docs and authorized direct publication. Existing news retained; no program/payment/booking/entitlement/mail change. Publication pending verification.
