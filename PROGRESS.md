@@ -169,3 +169,5 @@ HB-909 (2026-12-18): Approved v5 teacher examination news in four languages, HB-
 HB-915: correct only the diesel eligibility sentence in four Delica news translations and the Chinese source; November builds already qualify, December builds reach 25 on their individual manufacture dates.
 
 HB-913: add the existing main-site analytics beacon once to all 402 four-language news detail pages and the existing article renderer; preserve all article text and layout. Browser acceptance uses task-scoped UTM markers and removes only its own events.
+
+HB-919 (2026-12-18): Existing homepage build/CI now rejects main news articles with missing, duplicate or wrong-site analytics. External Muse-1210-news builder adds exactly the existing main-site beacon; four-language offline fixtures passed and were removed. No existing news or public page bytes changed.
