@@ -3,9 +3,32 @@
 import json
 from pathlib import Path
 from html import escape
+from html.parser import HTMLParser
+from urllib.parse import urljoin, urlsplit
 from main_news import render_news_lists
 
 ROOT = Path(__file__).resolve().parents[1]
+
+# HB-919: fail before generating files when a news article loses or duplicates analytics.
+class NewsAnalytics(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.beacons = []
+    def handle_starttag(self, tag, attrs):
+        if tag != 'script':
+            return
+        attrs = dict(attrs)
+        url = urlsplit(urljoin('https://nice.okinawa/', attrs.get('src') or ''))
+        if url.hostname == 'analytics.nice.okinawa' and url.path == '/beacon.js':
+            self.beacons.append(attrs)
+
+for locale in ('zh-hans', 'zh-hant', 'ja', 'en'):
+    for article in (ROOT / locale / 'news').glob('*/index.html'):
+        parsed = NewsAnalytics()
+        parsed.feed(article.read_text())
+        if len(parsed.beacons) != 1 or parsed.beacons[0].get('data-site') != 'nice-okinawa':
+            raise ValueError(f'News analytics must appear exactly once with data-site=nice-okinawa: {article.relative_to(ROOT)}')
+
 copy = json.loads((ROOT / 'content/home/copy.json').read_text())
 assert all(len(v) == 4 and all(isinstance(s, str) and s for s in v) for v in copy.values())
 def t(key, tag='span', attrs=''):
