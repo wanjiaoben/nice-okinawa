@@ -171,3 +171,5 @@ HB-915: correct only the diesel eligibility sentence in four Delica news transla
 HB-913: add the existing main-site analytics beacon once to all 402 four-language news detail pages and the existing article renderer; preserve all article text and layout. Browser acceptance uses task-scoped UTM markers and removes only its own events.
 
 HB-919 (2026-12-18): Existing homepage build/CI now rejects main news articles with missing, duplicate or wrong-site analytics. External Muse-1210-news builder adds exactly the existing main-site beacon; four-language offline fixtures passed and were removed. No existing news or public page bytes changed.
+
+HB-922: correct five approved points in the four-language December 2001 vehicle-import article and Chinese source: manufacture date, individual 25-year eligibility, original-configuration EPA condition, C&F quotation and direct source URL; preserve title, date and unrelated content.
