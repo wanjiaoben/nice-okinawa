@@ -173,3 +173,7 @@ HB-913: add the existing main-site analytics beacon once to all 402 four-languag
 HB-919 (2026-12-18): Existing homepage build/CI now rejects main news articles with missing, duplicate or wrong-site analytics. External Muse-1210-news builder adds exactly the existing main-site beacon; four-language offline fixtures passed and were removed. No existing news or public page bytes changed.
 
 HB-922: correct five approved points in the four-language December 2001 vehicle-import article and Chinese source: manufacture date, individual 25-year eligibility, original-configuration EPA condition, C&F quotation and direct source URL; preserve title, date and unrelated content.
+
+HB-931 (2026-12-19): B content. Approved BR-2026-099–103 assigned subset in four languages; exact reviewed Docs. BR-098 withheld after newer JMA warning-criteria notice. Existing news retained; no program/payment/booking/entitlement/mail changes. Publication pending verification.
+
+HB-931 (2026-12-19): Wan explicitly approved PR126/46/58/682 and BR-2026-098 original text on main and Activity. Added four-language BR098 without rewriting; prior hold superseded. No program or existing news changes.
