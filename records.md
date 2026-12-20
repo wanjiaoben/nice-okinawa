@@ -22,3 +22,5 @@ HB-890 (2026-12-18): B content. Approved BR-2026-094–097 assigned subset, four
 HB-931 (2026-12-19): B content. Approved BR-2026-099–103 assigned subset in four languages; exact reviewed Docs. BR-098 withheld after newer JMA warning-criteria notice. Existing news retained; no program/payment/booking/entitlement/mail changes. Publication pending verification.
 
 HB-935 (2026-12-20): B content. Three assigned reviewed articles in four languages, only handoff-specified date/timezone/approval/hotel corrections. Existing news and programs retained. Main news index used; homepage 100-item cap unchanged. Publication pending verification.
+
+HB-937 (2026-12-20): homepage selects latest 97 content records plus 3 retained legacy entries (100 total); adds HB-931/935 original four-language titles; all article/index URLs and other homepage sections preserved. Mobile preview acceptance pending.

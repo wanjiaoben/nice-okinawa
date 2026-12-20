@@ -7,7 +7,7 @@ def load_news(root, copy):
     if not source.exists():
         return []
     records = json.loads(source.read_text())
-    if not isinstance(records, list) or len(records) > 100:
+    if not isinstance(records, list):
         raise ValueError('news records')
     seen = set()
     for item in records:
@@ -70,6 +70,8 @@ def news_category(root, href):
 def render_news_lists(root, copy):
     from html import escape
     entries = [dict(item, href='/zh-hans/news/' + item['slug'] + '/', attrs='data-news-slug="' + item['slug'] + '"') for item in load_news(root, copy)]
+    # Keep the three existing legacy entries within the 100-row homepage limit.
+    entries = sorted(entries, key=lambda item: item['date'], reverse=True)[:97]
     entries += [
         dict(id='TRAVEL-TRANSPORT-20261104-01', title='transportTitle', date='2026.11.04', href='/zh-hans/news/okinawa-licensed-transport-guide-20261104/', attrs='data-route="transport"'),
         dict(id='legacy-training', title='grantTitle', date='2026.11.03', href='https://training.nice.okinawa/news/naha-foreign-talent-training-grant-2026/', attrs=''),

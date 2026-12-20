@@ -179,3 +179,5 @@ HB-931 (2026-12-19): B content. Approved BR-2026-099–103 assigned subset in fo
 HB-931 (2026-12-19): Wan explicitly approved PR126/46/58/682 and BR-2026-098 original text on main and Activity. Added four-language BR098 without rewriting; prior hold superseded. No program or existing news changes.
 
 HB-935 (2026-12-20): B content. Three assigned reviewed articles in four languages, only handoff-specified date/timezone/approval/hotel corrections. Existing news and programs retained. Main news index used; homepage 100-item cap unchanged. Publication pending verification.
+
+HB-937 (2026-12-20): homepage selects latest 97 content records plus 3 retained legacy entries (100 total); adds HB-931/935 original four-language titles; all article/index URLs and other homepage sections preserved. Mobile preview acceptance pending.
