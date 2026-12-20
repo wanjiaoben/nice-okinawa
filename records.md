@@ -24,3 +24,5 @@ HB-931 (2026-12-19): B content. Approved BR-2026-099–103 assigned subset in fo
 HB-935 (2026-12-20): B content. Three assigned reviewed articles in four languages, only handoff-specified date/timezone/approval/hotel corrections. Existing news and programs retained. Main news index used; homepage 100-item cap unchanged. Publication pending verification.
 
 HB-937 (2026-12-20): homepage selects latest 97 content records plus 3 retained legacy entries (100 total); adds HB-931/935 original four-language titles; all article/index URLs and other homepage sections preserved. Mobile preview acceptance pending.
+
+HB-939 B内容｜2026-12-20：两篇审定学习新闻四语上架候选，去除编辑交接信息，发布日期改2026-12-20；正文和旧新闻保留，其他程序/支付/权益不变。Wan「今天上」；候选待检查，尚未上线。
