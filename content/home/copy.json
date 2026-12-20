@@ -2566,5 +2566,23 @@
     "馬尼拉直飛那霸，沖繩多了一條南邊來的路",
     "マニラから那覇へ直行便、沖縄に南からの新しい入口",
     "Manila to Naha Nonstop: A New Southern Door into Okinawa"
+  ],
+  "br1220irtTitle": [
+    "BJT 答对 60 题就是 600 分吗？",
+    "BJT 答對 60 題就有 600 分嗎？",
+    "BJTで60問正解すれば600点になる？",
+    "Does getting 60 BJT questions right mean a score of 600?"
+  ],
+  "br1220irtDesc": [
+    "80 题答对 60 题，能确定的是正确率为 75%。现行 BJT 的分数上限是 800 分，但也不能据此推算出 600 分。",
+    "80 題答對 60 題，可以確定的是答對率為 75%。現行 BJT 的分數上限是 800 分，但也不能據此推算出 600 分。",
+    "80問中60問正解なら、正答率は75％です。現行のBJTは800点満点ですが、そこから600点と計算することはできません。",
+    "Getting 60 out of 80 questions right gives you 75% accuracy. Even though the current BJT scale tops out at 800, that percentage alone cannot tell you whether you scored 600."
+  ],
+  "br1220irtRead": [
+    "阅读",
+    "閱讀",
+    "読む",
+    "Read"
   ]
 }
