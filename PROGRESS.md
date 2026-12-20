@@ -197,3 +197,5 @@ HB-877 — 2026-12-20: add two approved four-language learning news items (2027 
 Muse-1220-BJTCOL1 — 2026-12-20: publish approved Simplified Chinese learning column; preserve original paragraphs and byline. Traditional Chinese/English/Japanese await the assigned translation workflow.
 
 BR-2026-1220-IRT: publish the reviewed four-language BJT scoring explainer with five official sources; Duet final review 2026-12-20 passed, direct publication authorized in task decision. Content only.
+
+HB-953: publish three reviewed direct-flight landing pages (two English, one Traditional Chinese), five visible FAQs each with matching structured data, sitemap and llms.txt entries. Three-stage review passed; Wan direct-publication decision 2026-12-20. Existing pages unchanged.

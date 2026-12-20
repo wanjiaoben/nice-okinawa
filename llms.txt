@@ -71,3 +71,8 @@ Many of the best local suppliers and companies in Japan do not speak English. CA
 The main focus is Okinawa. Staff in Tokyo, Osaka and Hokkaido also follow up, so requests anywhere in Japan can be handled.
 Car rental, chauffeur-driven hire and fishing boats are provided by locally licensed operators. CATALINA JAPAN K.K. introduces, arranges and follows up; it does not operate these services itself. Its role is end-to-end arrangement and coordination, drawing on more than ten years of experience to make things run smoothly.
 Address: 沖縄県那覇市前島三丁目25番2 泊ポートビル1F (Naha, Okinawa, Japan)Contact: info@nice.okinawa, WhatsApp +81 70-8952-3968
+
+<!-- HB-953: reviewed direct-flight landing pages -->
+- https://nice.okinawa/en/san-francisco-to-okinawa-nonstop/
+- https://nice.okinawa/en/manila-to-okinawa-direct-flight/
+- https://nice.okinawa/zh-hant/kaohsiung-to-okinawa-direct-flight/
