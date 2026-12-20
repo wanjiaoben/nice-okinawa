@@ -28,3 +28,5 @@ HB-937 (2026-12-20): homepage selects latest 97 content records plus 3 retained 
 HB-939 B内容｜2026-12-20：两篇审定学习新闻四语上架候选，去除编辑交接信息，发布日期改2026-12-20；正文和旧新闻保留，其他程序/支付/权益不变。Wan「今天上」；候选待检查，尚未上线。
 
 HB-877 — 2026-12-20: add two approved four-language learning news items (2027 category documents; IOM survey via Jiji Press). Preserve prior articles and application logic. Publication authorized in handoff; exact versions and checks: /Users/jiajia/repos/HB-877/REPORT.md.
+
+Muse-1220-BJTCOL1 — 2026-12-20: publish approved Simplified Chinese learning column; preserve original paragraphs and byline. Traditional Chinese/English/Japanese await the assigned translation workflow.
