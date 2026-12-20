@@ -1,3 +1,7 @@
+## Muse-1220-BJTCOL1｜2026-12-20 三语补发
+
+完成已互审通过的繁中、英文、日文稿，署名按语言；四语切换、三语新闻列表和sitemap已补齐。16段逐段保持审定文字，简体正文未变。候选从4cacdd4构建，待原门禁、固定预览、正式版本核验与Drive备份；任务完整证据见/Users/jiajia/repos/Muse-1220-BJTCOL1/REPORT.md。
+
 T0705-08 design tokens synced to RULES.md; no existing page styles changed.
 T0705-04 merged T0705-04/07/08 wan-rules PRs; main is on WAN constitution v1.2 and design tokens, pending tag v2026.07.05-wan-rules-v1.2.
 T0705-04 tag v2026.07.05-wan-rules-v1.2 pushed; main check_wan_constitution.sh PASS.
