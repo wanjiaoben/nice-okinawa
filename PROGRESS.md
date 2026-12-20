@@ -195,3 +195,5 @@ HB-939 B内容｜2026-12-20：两篇审定学习新闻四语上架候选，去�
 HB-877 — 2026-12-20: add two approved four-language learning news items (2027 category documents; IOM survey via Jiji Press). Preserve prior articles and application logic. Publication authorized in handoff; exact versions and checks: /Users/jiajia/repos/HB-877/REPORT.md.
 
 Muse-1220-BJTCOL1 — 2026-12-20: publish approved Simplified Chinese learning column; preserve original paragraphs and byline. Traditional Chinese/English/Japanese await the assigned translation workflow.
+
+BR-2026-1220-IRT: publish the reviewed four-language BJT scoring explainer with five official sources; Duet final review 2026-12-20 passed, direct publication authorized in task decision. Content only.
