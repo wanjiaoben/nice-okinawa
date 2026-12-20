@@ -26,3 +26,5 @@ HB-935 (2026-12-20): B content. Three assigned reviewed articles in four languag
 HB-937 (2026-12-20): homepage selects latest 97 content records plus 3 retained legacy entries (100 total); adds HB-931/935 original four-language titles; all article/index URLs and other homepage sections preserved. Mobile preview acceptance pending.
 
 HB-939 B内容｜2026-12-20：两篇审定学习新闻四语上架候选，去除编辑交接信息，发布日期改2026-12-20；正文和旧新闻保留，其他程序/支付/权益不变。Wan「今天上」；候选待检查，尚未上线。
+
+HB-877 — 2026-12-20: add two approved four-language learning news items (2027 category documents; IOM survey via Jiji Press). Preserve prior articles and application logic. Publication authorized in handoff; exact versions and checks: /Users/jiajia/repos/HB-877/REPORT.md.
