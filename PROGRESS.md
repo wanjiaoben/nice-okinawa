@@ -202,3 +202,5 @@ HB-953: publish three reviewed direct-flight landing pages (two English, one Tra
 
 ## Muse-1221-954-1｜DMM 水族馆四语商机点评
 三审原稿全文新增主站四语新闻及既有首页/列表/sitemap入口；末句保留已核验英文包车专题。沿用新闻模板与构建，不改业务逻辑；候选待原门和固定预览核验。
+
+BR-2026-106-110 — 2026-12-22: publish five Duet-reviewed four-language news items (JICE teacher training, MHLW leave statistics, Sapporo Moiwa opening, Shuri Castle excavation exhibition, winter fire-safety Japanese). Wan 2026-12-21 「1-5上新闻」. Content only; text unchanged from reviewed draft.
