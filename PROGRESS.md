@@ -199,3 +199,6 @@ Muse-1220-BJTCOL1 — 2026-12-20: publish approved Simplified Chinese learning c
 BR-2026-1220-IRT: publish the reviewed four-language BJT scoring explainer with five official sources; Duet final review 2026-12-20 passed, direct publication authorized in task decision. Content only.
 
 HB-953: publish three reviewed direct-flight landing pages (two English, one Traditional Chinese), five visible FAQs each with matching structured data, sitemap and llms.txt entries. Three-stage review passed; Wan direct-publication decision 2026-12-20. Existing pages unchanged.
+
+## Muse-1221-954-1｜DMM 水族馆四语商机点评
+三审原稿全文新增主站四语新闻及既有首页/列表/sitemap入口；末句保留已核验英文包车专题。沿用新闻模板与构建，不改业务逻辑；候选待原门和固定预览核验。
