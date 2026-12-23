@@ -208,3 +208,5 @@ BR-2026-106-110 — 2026-12-22: publish five Duet-reviewed four-language news it
 HB-980 / Muse-1214-07 — 2026-12-22: publish two reviewed four-language items on the main site (Japan Post EMS rates from February 2027; BR-2026-087 sector-policy changes). Content only; reviewed text unchanged.
 
 Muse-1222-954-1 / BR-2026-111-114 — 2026-12-23: publish five reviewed four-language items on the main site. Content only; reviewed text unchanged.
+
+BR-2026-115-118 / HB-877 — 2026-12-23: publish five reviewed four-language items on the main site. Content only; reviewed text unchanged.

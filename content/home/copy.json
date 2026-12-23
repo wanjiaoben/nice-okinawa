@@ -2764,5 +2764,65 @@
     "以那霸市為例：年末通常垃圾收集至2026年12月31日，年始自2027年1月4日起恢復；粗大垃圾須提前申請（網上或電話），年末年初申請擁擠，官方建議盡早辦；清潔中心直接持ち込み（自行送入）須電話事前預約，年末預約受理至12月28日，1月4日起恢復。",
     "那覇市の例では、年末の通常収集は2026年12月31日まで、年始は2027年1月4日から再開します。",
     "Taking Naha City as an example: regular year-end collection runs until 31 December 2026 and resumes from 4 January 2027. Oversized waste requires an advance application online or by phone, and the city asks residents to apply early because the year-end period is busy."
+  ],
+  "br115Title": [
+    "日本在留申请API故障：期限临近时，先换官方入口，不要只等恢复",
+    "日本在留申請API故障：期限臨近時，先換官方入口，不要只等恢復",
+    "在留手続申請APIが利用不可：期限が近い場合は、別の公式入口へ",
+    "Japan residence-application API outage: if your deadline is near, switch to another official route"
+  ],
+  "br115Desc": [
+    "通过在留手续申请API办理在留申请的入口，目前还不能用。出入国在留管理厅（入管）说明，自2026年12月19日17时左右起，与Mynaportal的连接中断，因此无法通过在留手续申请API办理在留诸申请；连接恢复后会另行通知。",
+    "透過在留手續申請API辦理在留申請的入口，目前還不能用。出入國在留管理廳（入管）說明，自2026年12月19日17時左右起，與Mynaportal的連結中斷，因此無法透過在留手續申請API辦理在留諸申請；連結恢復後會另行通知。",
+    "在留手続申請APIを使った在留諸申請の入口は、現在も利用できません。出入国在留管理庁は、2026年12月19日17時ころからマイナポータルとの連携が不通となっているため、在留手続申請APIを活用した在留諸申請の手続きを行うことができないと案内しています。",
+    "The route for filing residence applications through the Residence Procedures Application API is still unavailable."
+  ],
+  "br118Title": [
+    "那个用相机和笔记留下琉球记忆的人：鎌倉芳太郎与宫古岛狩俣，免费展到12月27日",
+    "那個用相機和筆記留下琉球記憶的人：鎌倉芳太郎與宮古島狩俣，免費展到12月27日",
+    "写真とノートで琉球の記憶を残した人：鎌倉芳太郎と宮古島・狩俣、無料展示は12月27日まで",
+    "The man who kept Ryukyu's memory in photographs and notes: Kamakura Yoshitaro and Karimata, free until December 27"
+  ],
+  "br118Desc": [
+    "在冲绳县立博物馆・美术馆（おきみゅー）的入口大厅，有一个只展到2026年12月27日的免费小展：「鎌倉的狩俣——鎌倉芳太郎的宫古岛狩俣调查100周年展」。",
+    "在沖繩縣立博物館・美術館（おきみゅー）的入口大廳，有一個只展到2026年12月27日的免費小展：「鎌倉的狩俣——鎌倉芳太郎的宮古島狩俣調查100周年展」。",
+    "沖縄県立博物館・美術館（おきみゅー）のエントランスホールで、2026年12月27日までの無料展示「鎌倉の狩俣―鎌倉芳太郎の宮古島狩俣調査100周年展」が開かれています。",
+    "In the entrance hall of the Okinawa Prefectural Museum and Art Museum (Okimyu), a small free exhibition runs only until December 27, 2026: \"Kamakura's Karimata — the centenary exhibition of Kamakura Yoshitaro's survey of Karimata on Miyako Island.\" It is open from December 15 to 27 in the entrance hall, admission is free, and museum hours are 9:00–18:00, until 20:00 on Fridays and Saturdays, closed on Mondays."
+  ],
+  "br116Title": [
+    "不会滑雪，也能带孩子去北海道玩雪：札幌国际新设雪乐园，5岁以上一日票6,000日元",
+    "不會滑雪，也能帶孩子去北海道玩雪：札幌國際新設雪樂園，5歲以上一日票JPY 6,000",
+    "スキーをしなくても子どもと雪遊び：札幌国際の新しい雪遊び広場、5歳以上1日6,000円",
+    "No skiing needed: Sapporo Kokusai's new snow playground, JPY 6,000 a day for ages five and up"
+  ],
+  "br116Desc": [
+    "札幌国际滑雪场新设的雪乐园「SNOW PLAYGROUND」已经开始营业。官方12月18日公告称，不滑雪、不玩单板的人也能在这里玩雪。",
+    "札幌國際滑雪場新設的雪樂園「SNOW PLAYGROUND」已經開始營業。官方12月18日公告稱，不滑雪、不玩單板的人也能在這裡玩雪。",
+    "札幌国際スキー場の新しい雪遊び広場「SNOW PLAYGROUND」の営業が始まりました。",
+    "Sapporo Kokusai Ski Resort's new snow playground, \"SNOW PLAYGROUND,\" has started operating. In its December 18 announcement, the resort says people who do not ski or snowboard can still spend time playing in the snow there."
+  ],
+  "br117Title": [
+    "学日语为什么不只是认识汉字？日本书道列入非遗后，冲绳书法家呼吁推广传承",
+    "學日語為什麼不只是認識漢字？日本書道列入非遺後，沖繩書法家呼籲推廣傳承",
+    "日本語学習は漢字を覚えるだけではない：書道のユネスコ登録後、沖縄の書道家が普及への協力を求める",
+    "Learning Japanese is more than recognising kanji: after shodo's UNESCO listing, Okinawa calligraphers call for wider teaching"
+  ],
+  "br117Desc": [
+    "日本的「书道」已经列入联合国教科文组织非物质文化遗产代表名录。文化厅公布，在中国厦门举行的联合国教科文组织非物质文化遗产保护公约第21届政府间委员会上，日本提案的「书道」于12月1日获得「记载」（列入）的决议。",
+    "日本的「書道」已經列入聯合國教科文組織非物質文化遺產代表名錄。文化廳公布，在中國廈門舉行的聯合國教科文組織非物質文化遺產保護公約第21屆政府間委員會上，日本提案的「書道」於12月1日獲得「記載」（列入）的決議。",
+    "日本の「書道」が、ユネスコ無形文化遺産の代表一覧表に記載されました。文化庁によると、中国・厦門で開かれたユネスコ無形文化遺産保護条約第21回政府間委員会で、日本が提案した「書道」は12月1日に「記載」の決議を受けました。",
+    "Japan's shodo, the way of calligraphy, has been inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity."
+  ],
+  "hb877n6Title": [
+    "签约前先看懂：雇用条件书九种语言翻译版上载",
+    "簽約前先看懂：雇用條件書九種語言翻譯版上載",
+    "署名の前に読もう：雇用契約書・雇用条件書の翻訳版が9言語で公開",
+    "Read Before You Sign: Employment Contract Forms Now in Nine Languages"
+  ],
+  "hb877n6Desc": [
+    "准备来日本工作或已在日本工作的人，签雇用契约前通常会拿到一份写明工作条件的文件。12月16日，外国人技能实习机构公布：技能实习制度和育成就劳制度的「雇用契约书及雇用条件书」，改正后版本的翻译版已经上载，共九种语言，包括中文、英语、越南语等。",
+    "準備來日本工作，或已經在日本工作的人，簽雇用契約之前，通常會拿到一份寫明工作條件的文件。12月16日，外國人技能實習機構公布：技能實習制度和育成就勞制度的「雇用契約書及雇用條件書」，改正後版本的翻譯版已經上載，共九種語言，包括中文、英語、越南語等。",
+    "日本で働く準備をしている人、すでに日本で働いている人は、雇用契約を結ぶ前に、労働条件を記した書類を受け取るのが普通です。",
+    "If you are preparing to work in Japan, or already working here, you will normally receive a document setting out your working conditions before you sign an employment contract."
   ]
 }

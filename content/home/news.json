@@ -1,5 +1,45 @@
 [
   {
+    "id": "br115",
+    "slug": "residence-application-api-outage-december-2026",
+    "date": "2026.12.23",
+    "title": "br115Title",
+    "description": "br115Desc",
+    "link": "read"
+  },
+  {
+    "id": "br118",
+    "slug": "kamakura-yoshitaro-karimata-exhibition-2026",
+    "date": "2026.12.23",
+    "title": "br118Title",
+    "description": "br118Desc",
+    "link": "read"
+  },
+  {
+    "id": "br116",
+    "slug": "sapporo-kokusai-snow-playground-2026",
+    "date": "2026.12.23",
+    "title": "br116Title",
+    "description": "br116Desc",
+    "link": "read"
+  },
+  {
+    "id": "br117",
+    "slug": "shodo-unesco-okinawa-calligraphers-2026",
+    "date": "2026.12.23",
+    "title": "br117Title",
+    "description": "br117Desc",
+    "link": "read"
+  },
+  {
+    "id": "hb877n6",
+    "slug": "otit-employment-conditions-nine-languages-2026",
+    "date": "2026.12.23",
+    "title": "hb877n6Title",
+    "description": "hb877n6Desc",
+    "link": "read"
+  },
+  {
     "id": "muse122954",
     "slug": "honda-ep3-25-year-us-import-business-2026",
     "date": "2026.12.23",
