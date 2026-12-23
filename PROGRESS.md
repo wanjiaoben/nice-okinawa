@@ -206,3 +206,5 @@ HB-953: publish three reviewed direct-flight landing pages (two English, one Tra
 BR-2026-106-110 — 2026-12-22: publish five Duet-reviewed four-language news items (JICE teacher training, MHLW leave statistics, Sapporo Moiwa opening, Shuri Castle excavation exhibition, winter fire-safety Japanese). Wan 2026-12-21 「1-5上新闻」. Content only; text unchanged from reviewed draft.
 
 HB-980 / Muse-1214-07 — 2026-12-22: publish two reviewed four-language items on the main site (Japan Post EMS rates from February 2027; BR-2026-087 sector-policy changes). Content only; reviewed text unchanged.
+
+Muse-1222-954-1 / BR-2026-111-114 — 2026-12-23: publish five reviewed four-language items on the main site. Content only; reviewed text unchanged.
