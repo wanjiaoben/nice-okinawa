@@ -2824,5 +2824,17 @@
     "準備來日本工作，或已經在日本工作的人，簽雇用契約之前，通常會拿到一份寫明工作條件的文件。12月16日，外國人技能實習機構公布：技能實習制度和育成就勞制度的「雇用契約書及雇用條件書」，改正後版本的翻譯版已經上載，共九種語言，包括中文、英語、越南語等。",
     "日本で働く準備をしている人、すでに日本で働いている人は、雇用契約を結ぶ前に、労働条件を記した書類を受け取るのが普通です。",
     "If you are preparing to work in Japan, or already working here, you will normally receive a document setting out your working conditions before you sign an employment contract."
+  ],
+  "muse12239541Title": [
+    "在留申请API停了，雇外国员工的店先做三件事",
+    "在留申請API停了，僱外國員工的店先做三件事",
+    "在留申請APIが止まったら、外国人スタッフを雇う店が先にやる3つのこと",
+    "Residence Application API Down: Three Things Employers Should Do First"
+  ],
+  "muse12239541Desc": [
+    "12月19日17时左右起，日本出入国在留管理厅与Mynaportal的连接中断，用在留手続申請API办的在留申请暂时办不了。官方说，在留期限临近等着急的人，可以考虑改用在留申请在线系统，或者到窗口申请；连接恢复后会另行通知。官方没有写期限会自动延长。",
+    "12月19日17時左右起，日本出入國在留管理廳與Mynaportal的連結中斷，用在留手続申請API辦的在留申請暫時辦不了。官方說，在留期限臨近等著急的人，可以考慮改用在留申請線上系統，或者到窗口申請；連結恢復後會另行通知。官方沒有寫期限會自動延長。",
+    "12月19日17時ごろから、出入国在留管理庁とマイナポータルの連携が不通となり、在留手続申請APIを使った在留諸申請ができなくなっています。在留期限が近付いているなど、お急ぎの方は、在留申請オンラインシステムの利用や窓口での申請を検討するよう案内されています。復旧したら改めて連絡するとのことです。期限が自動で延びるとは書かれていません。",
+    "Since around 5 p.m. on 19 December, the Immigration Services Agency of Japan has lost its connection with Mynaportal, and residence applications using the Residence Procedures Application API cannot be filed. The agency says people in a hurry, such as those whose period of stay is about to expire, can consider the online residence application system or applying at a counter. It will announce when the connection is restored. It has not said deadlines will be extended automatically."
   ]
 }

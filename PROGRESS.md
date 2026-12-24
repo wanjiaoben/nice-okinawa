@@ -210,3 +210,5 @@ HB-980 / Muse-1214-07 — 2026-12-22: publish two reviewed four-language items o
 Muse-1222-954-1 / BR-2026-111-114 — 2026-12-23: publish five reviewed four-language items on the main site. Content only; reviewed text unchanged.
 
 BR-2026-115-118 / HB-877 — 2026-12-23: publish five reviewed four-language items on the main site. Content only; reviewed text unchanged.
+
+Muse-1223-954-1 — 2026-12-24: publish one Duet-reviewed four-language business note on the main site (residence application API outage, three steps for employers). Content only; reviewed text unchanged.
