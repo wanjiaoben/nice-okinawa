@@ -1,5 +1,61 @@
 [
   {
+    "id": "br124",
+    "slug": "shikinaen-new-year-craft-market-2026",
+    "date": "2026.12.24",
+    "title": "br124Title",
+    "description": "br124Desc",
+    "link": "read"
+  },
+  {
+    "id": "br123",
+    "slug": "daikin-orchid-ladies-okinawa-2027",
+    "date": "2026.12.24",
+    "title": "br123Title",
+    "description": "br123Desc",
+    "link": "read"
+  },
+  {
+    "id": "br122",
+    "slug": "hokkaido-resort-liner-onsen-ski-2026",
+    "date": "2026.12.24",
+    "title": "br122Title",
+    "description": "br122Desc",
+    "link": "read"
+  },
+  {
+    "id": "Muse-1224-954-1",
+    "slug": "jnto-november-visitors-okinawa-business-2026",
+    "date": "2026.12.24",
+    "title": "muse12249541Title",
+    "description": "muse12249541Desc",
+    "link": "read"
+  },
+  {
+    "id": "br121",
+    "slug": "regional-guide-interpreters-three-areas-2026",
+    "date": "2026.12.24",
+    "title": "br121Title",
+    "description": "br121Desc",
+    "link": "read"
+  },
+  {
+    "id": "br120",
+    "slug": "technical-intern-sanctions-december-2026",
+    "date": "2026.12.24",
+    "title": "br120Title",
+    "description": "br120Desc",
+    "link": "read"
+  },
+  {
+    "id": "br119",
+    "slug": "mhlw-skills-visibility-company-training-2026",
+    "date": "2026.12.24",
+    "title": "br119Title",
+    "description": "br119Desc",
+    "link": "read"
+  },
+  {
     "id": "Muse-1223-954-1",
     "slug": "residence-api-outage-employers-three-steps-2026",
     "date": "2026.12.24",
