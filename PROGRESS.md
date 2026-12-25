@@ -220,3 +220,5 @@ HB-962 — 2026-12-25: publish one reviewed four-language explainer on the main 
 Muse-1225-954-1 — 2026-12-25: publish one Duet-reviewed four-language business note on the main site (Daikin Orchid Ladies 2027, where spectators stay and how they get there). Content only; reviewed text with the four Duet fixes applied.
 
 BR-2026-125-132 — 2026-12-25: publish eight Duet-reviewed four-language news items on the main site (immigration year-end closure, Hokkaido heavy-snow risk, Naha convenience-store certificates, Shurijo New Year events, inbound spending, Ishigaki port covered walkway, Hokkaido snow depth, AI side-job account). Content only; reviewed text with the Duet fixes applied; 131 updated to the 12:00 observation.
+
+Muse-1225-JUCGEO1 — 2026-12-25: publish four Duet-reviewed four-language car export price notes (X-Trail to Bristol, Prado to Dar es Salaam, Vezel to Burundi, C-HR to Zimbabwe; C&F reference prices checked 2026-12-25). Content only; reviewed text unchanged.

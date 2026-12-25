@@ -1,5 +1,37 @@
 [
   {
+    "id": "jucxtrail",
+    "slug": "nissan-x-trail-2017-japan-to-bristol-uk-cf-price",
+    "date": "2026.12.25",
+    "title": "jucxtrailTitle",
+    "description": "jucxtrailDesc",
+    "link": "read"
+  },
+  {
+    "id": "jucprado",
+    "slug": "toyota-prado-japan-to-dar-es-salaam-tanzania-cf-price",
+    "date": "2026.12.25",
+    "title": "jucpradoTitle",
+    "description": "jucpradoDesc",
+    "link": "read"
+  },
+  {
+    "id": "jucvezel",
+    "slug": "honda-vezel-hybrid-2017-japan-to-burundi-cf-price",
+    "date": "2026.12.25",
+    "title": "jucvezelTitle",
+    "description": "jucvezelDesc",
+    "link": "read"
+  },
+  {
+    "id": "jucchr",
+    "slug": "toyota-c-hr-2019-japan-to-zimbabwe-cf-price",
+    "date": "2026.12.25",
+    "title": "jucchrTitle",
+    "description": "jucchrDesc",
+    "link": "read"
+  },
+  {
     "id": "br2026125",
     "slug": "japan-immigration-offices-year-end-closure-2026",
     "date": "2026.12.25",
