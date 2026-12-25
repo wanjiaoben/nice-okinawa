@@ -216,3 +216,5 @@ Muse-1223-954-1 — 2026-12-24: publish one Duet-reviewed four-language business
 BR-2026-119-124 / Muse-1224-954-1 — 2026-12-24: publish six reviewed news items and one business note in four languages on the main site. Content only; reviewed text unchanged.
 
 HB-962 — 2026-12-25: publish one reviewed four-language explainer on the main site (how we set BJT practice questions, nine official sources). Content only; reviewed text unchanged.
+
+Muse-1225-954-1 — 2026-12-25: publish one Duet-reviewed four-language business note on the main site (Daikin Orchid Ladies 2027, where spectators stay and how they get there). Content only; reviewed text with the four Duet fixes applied.
