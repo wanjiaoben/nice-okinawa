@@ -2920,5 +2920,17 @@
     "厚生勞動省公布了勞動政策審議會人才開發分科會的建議。分科會自今年10月起討論，報告概要落款為12月21日。",
     "厚生労働省は、労働政策審議会人材開発分科会の建議を公表しました。分科会では今年10月から議論が重ねられ、報告の概要は12月21日付です。",
     "Japan's Ministry of Health, Labour and Welfare (MHLW) has published a recommendation from the Human Resources Development Subcommittee of the Labour Policy Council."
+  ],
+  "hb962Title": [
+    "我们是怎么出题的：先看官方公开了什么",
+    "我們是怎麼出題的：先看官方公開了什麼",
+    "私たちはどう問題を作っているか：公式に公開されていることから",
+    "How we set our questions: starting from what the official sources say"
+  ],
+  "hb962Desc": [
+    "BJT 的分数不是答对一题加几分、加满为止（来源6）。日本汉字能力检定协会公开说明，计分不是把每题的原始分简单相加，而是对答题结果作项目反应理论（IRT）统计处理，并等值化到基准群体，使分数不受试题难度差异左右（来源1第5页）。面向学校和企业的页面把这种分数叫「尺度得点」，说换算式会反映题目难度（来源6）。三部分各自的1～7级排名，也是用 IRT 算出能力值、再与过去的考生比较（来源8）。出题方面，协会2026年的自评表说，题目基于过去的数据作 IRT 分析，经测试分析专家监督的会议审定后组成试卷（来源9）。考试共80题，听解、听读解、读解三部分九类题型，时间与题量官方都公开了（来源7，题型样本见来源3–5）。2027年4月1日起分数范围改为100～1000，出题形式不变（来源2）。",
+    "BJT 的分數不是答對一題加幾分、加滿為止（來源6）。日本漢字能力檢定協會公開說明，計分不是把每題的原始分簡單相加，而是對作答結果作試題反應理論（IRT）統計處理，並等化到基準群體，使分數不受試題難度差異左右（來源1第5頁）。面向學校和企業的頁面把這種分數叫「尺度得點」，說換算式會反映題目難度（來源6）。三部分各自的1～7級排名，也是用 IRT 算出能力值、再與過去的考生比較（來源8）。出題方面，協會2026年的自評表說，題目基於過去的數據作 IRT 分析，經測試分析專家監督的會議審定後組成試卷（來源9）。考試共80題，聽解、聽讀解、讀解三部分九類題型，時間與題量官方都公開了（來源7，題型樣本見來源3–5）。2027年4月1日起分數範圍改為100～1000，出題形式不變（來源2）。",
+    "BJTのスコアは、正解1問ごとに何点かを積み上げる方式ではありません（資料6）。日本漢字能力検定協会は、解答結果に項目応答理論（IRT）による統計処理を施し、基準集団に等化して、問題の難易度に左右されない方法でスコアを算出していると公開しています（資料1、5ページ）。学校・企業向けのページでは、この得点を「尺度得点」と呼び、問題の難易度が反映される換算式を用いると説明しています（資料6）。聴解・聴読解・読解の部門別ランク（1～7）も、IRTに基づく統計処理で能力値を算出し、過去の受験者と比較して表示されます（資料8）。作問については、協会の2026年の自己評価シートに、過去のデータに基づくIRT分析を行い、テスト分析の専門家監修による承認会議で検討された問題で構成しているとあります（資料9）。試験は全80問、聴解・聴読解・読解の3部門9形式で、時間と問題数は公式に公開されています（資料7、形式のサンプルは資料3～5）。2027年4月1日からスコアの範囲は100～1000点に変わりますが、出題形式は変わりません（資料2）。",
+    "A BJT score is not built by adding a few points for each correct answer (Source 6). The Japan Kanji Aptitude Testing Foundation states publicly that responses are processed statistically using item response theory (IRT) and equated to a reference group, so scores are not swayed by differences in question difficulty (Source 1, p.5). Its page for schools and companies calls this a \"scaled score\" and says the conversion formula reflects question difficulty (Source 6). The 1–7 rank for each of the three parts is also calculated with IRT and compared with past test takers (Source 8). On question setting, the Foundation's 2026 self-assessment sheet says questions are analysed with IRT using past data and approved at a review meeting supervised by test-analysis specialists (Source 9). The test has 80 questions across listening, integrated listening and reading, and reading — nine question types in all — with timings and question counts published officially (Source 7; samples in Sources 3–5). From 1 April 2027 the score range changes to 100–1,000, while the question format stays the same (Source 2)."
   ]
 }

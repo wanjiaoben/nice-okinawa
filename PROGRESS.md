@@ -214,3 +214,5 @@ BR-2026-115-118 / HB-877 — 2026-12-23: publish five reviewed four-language ite
 Muse-1223-954-1 — 2026-12-24: publish one Duet-reviewed four-language business note on the main site (residence application API outage, three steps for employers). Content only; reviewed text unchanged.
 
 BR-2026-119-124 / Muse-1224-954-1 — 2026-12-24: publish six reviewed news items and one business note in four languages on the main site. Content only; reviewed text unchanged.
+
+HB-962 — 2026-12-25: publish one reviewed four-language explainer on the main site (how we set BJT practice questions, nine official sources). Content only; reviewed text unchanged.
