@@ -224,3 +224,5 @@ BR-2026-125-132 — 2026-12-25: publish eight Duet-reviewed four-language news i
 Muse-1225-JUCGEO1 — 2026-12-25: publish four Duet-reviewed four-language car export price notes (X-Trail to Bristol, Prado to Dar es Salaam, Vezel to Burundi, C-HR to Zimbabwe; C&F reference prices checked 2026-12-25). Content only; reviewed text unchanged.
 
 BR-2026-138/139 — 2026-12-26: publish two reviewed four-language news items on the main site (Sapporo Kokusai closed on December 26 after road closure; Okinawa November visitor figures). Content only; reviewed text unchanged. Roll back by reverting this PR.
+
+Muse-1227-954-1 — 2026-12-27: publish one Duet-reviewed four-language business note on the main site (JUNGLIA seven night shows from December 28 to January 3: plan northern Okinawa as a full day and settle the return first). Content only; reviewed text unchanged. Roll back by reverting this PR.
