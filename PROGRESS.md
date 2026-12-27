@@ -226,3 +226,5 @@ Muse-1225-JUCGEO1 — 2026-12-25: publish four Duet-reviewed four-language car e
 BR-2026-138/139 — 2026-12-26: publish two reviewed four-language news items on the main site (Sapporo Kokusai closed on December 26 after road closure; Okinawa November visitor figures). Content only; reviewed text unchanged. Roll back by reverting this PR.
 
 Muse-1227-954-1 — 2026-12-27: publish one Duet-reviewed four-language business note on the main site (JUNGLIA seven night shows from December 28 to January 3: plan northern Okinawa as a full day and settle the return first). Content only; reviewed text unchanged. Roll back by reverting this PR.
+
+HB-1052 — 2026-12-28: publish the first weekly fishing news on the main site in four languages (year-end fishing: December GT peak, squid season, charters over New Year). Text as reviewed (Yang wrote, Muse cross-checked, Duet third review passed 2026-12-27); prices only as already published. Content only. Roll back by reverting this PR.
