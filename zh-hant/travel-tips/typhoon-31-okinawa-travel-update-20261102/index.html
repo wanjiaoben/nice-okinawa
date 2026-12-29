@@ -4,4 +4,4 @@ if(typeof module!=='undefined')module.exports={state};
 if(typeof document==='undefined')return;
 function refresh(){document.querySelectorAll('[data-travel-deadline]').forEach(function(el){var s=state(el.dataset.travelChecked,el.dataset.travelDeadline,Date.now());if(el.dataset.travelKind==='card')el.hidden=s!=='current';else {el.textContent=s==='current'?el.dataset.current:el.dataset.historical;el.dataset.state=s;}});}
 refresh();setInterval(refresh,30000);document.addEventListener('visibilitychange',refresh);
-})(this);</script></body></html>
+})(this);</script><script src="https://analytics.nice.okinawa/beacon.js" data-site="nice-okinawa" defer></script></body></html>
