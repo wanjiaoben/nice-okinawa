@@ -52,6 +52,9 @@ SERVICES = {
     'mice': ({'zh-hans': 'https://nice.okinawa/zh-hans/partners/mice/', 'zh-hant': 'https://nice.okinawa/zh-hant/partners/mice/',
               'en': 'https://nice.okinawa/en/partners/mice/', 'ja': 'https://nice.okinawa/en/partners/mice/'},
              {'zh-hans': '企业团建与会议（MICE）', 'zh-hant': '企業團建與會議（MICE）', 'en': 'MICE and company team building', 'ja': '企業のチームビルディング・MICE'}),
+    'teambuilding': ({'zh-hans': 'https://nice.okinawa/zh-hans/partners/team-building/', 'zh-hant': 'https://nice.okinawa/en/partners/team-building/',
+                      'en': 'https://nice.okinawa/en/partners/team-building/', 'ja': 'https://nice.okinawa/en/partners/team-building/'},
+                     {'zh-hans': '冲绳企业团建，从头到尾一个窗口', 'zh-hant': 'Corporate team building in Okinawa', 'en': 'Corporate team building in Okinawa, one desk from start to finish', 'ja': 'Corporate team building in Okinawa'}),
     'bjt': ({l: 'https://exams.nice.okinawa/bjt' for l in LANGS},
             {'zh-hans': 'BJT 商务日语备考', 'zh-hant': 'BJT 商務日語備考', 'en': 'BJT business Japanese practice', 'ja': 'BJT対策・ビジネス日本語'}),
     'cars': ({'zh-hans': 'https://japanusedcars.nice.okinawa/zh-hans/', 'zh-hant': 'https://japanusedcars.nice.okinawa/zh-hant/',
@@ -94,6 +97,8 @@ def service(slug, cat='travel'):
         return 'fishing'
     if re.search(r'snorkel|whale|kerama|diving|coral', slug):
         return 'snorkel'
+    if 'corporate-team-building' in slug:
+        return 'teambuilding'
     if re.search(r'mice|conference|convention|incentive|team-building|groups?(-|$)', slug):
         return 'mice'
     return 'activity'
