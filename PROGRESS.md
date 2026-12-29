@@ -234,3 +234,4 @@ HB-1081 (cont.) — 2026-12-29: learning (196 pages) and used-car (52 pages) blo
 - HB-1075（2026-12-29）合作页补装访客统计：93 个 partners 页 + 7 个漏装页贴上全站同一个 beacon.js；站点地图补 /partners/、/zh/partners/、/ja/partners/。候选分支 kc/hb-1075-partners-beacon，未上线。四个新闻列表页由发新闻的程序生成，本次未动。
 Goose-1229-MARINE-FEATURES — 2026-12-29: ten humpback whale articles (four languages + zh-Hans sources): private charter price JPY 348,000 -> 384,000 per boat; activity dates 23 January – 18 March 2027 added; OW article direct answer updated. Rollback: revert the merge commit.
 HB-1084 — 2026-12-29: agency-fee wording unified in the 12-08 article (four languages + zh-Hans source): JPY 50,000 under JPY 1,000,000 hammer price, JPY 100,000 at JPY 1,000,000 or more. Rollback: revert the merge commit.
+- HB-1076 (2026-12-29): 新增企业团建宣传页 /zh-hans|en/partners/team-building/ 与新闻稿 okinawa-corporate-team-building-one-desk-karate-2026（简中、英文），与 mice 页互链，劈瓦统一写「可以加，按道场安排」；未进首页卡片（只有两语）。候选，待 Wan 说合并。
