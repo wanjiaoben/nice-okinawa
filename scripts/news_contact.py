@@ -46,6 +46,9 @@ SERVICES = {
                 {'zh-hans': '冲绳包船钓鱼', 'zh-hant': '沖繩包船釣魚', 'en': 'Okinawa private fishing charters', 'ja': '沖縄の釣り船チャーター'}),
     'snorkel': ({l: 'https://snorkel.nice.okinawa/' for l in LANGS},
                 {'zh-hans': '冲绳浮潜', 'zh-hant': '沖繩浮潛', 'en': 'Okinawa snorkeling', 'ja': '沖縄のシュノーケリング'}),
+    'whale': ({'zh-hans': 'https://snorkel.nice.okinawa/whale-swim/zh/', 'zh-hant': 'https://snorkel.nice.okinawa/',
+               'en': 'https://snorkel.nice.okinawa/whale-swim/', 'ja': 'https://snorkel.nice.okinawa/'},
+              {'zh-hans': '2027 冲绳座头鲸共游', 'zh-hant': '沖繩浮潛', 'en': 'Swim with humpback whales in Okinawa', 'ja': '沖縄のシュノーケリング'}),
     'activity': ({'zh-hans': 'https://activity.nice.okinawa/', 'zh-hant': 'https://activity.nice.okinawa/zh-TW/',
                   'en': 'https://activity.nice.okinawa/en/', 'ja': 'https://activity.nice.okinawa/ja/'},
                  {'zh-hans': '冲绳包车与当地活动', 'zh-hant': '沖繩包車與當地活動', 'en': 'Okinawa private car and local activities', 'ja': '沖縄の貸切車・現地アクティビティ'}),
@@ -95,6 +98,8 @@ def service(slug, cat='travel'):
         return 'cars'
     if re.search(r'fishing|angl|squid|(^|-)gt(-|$)', slug):
         return 'fishing'
+    if 'humpback-whale' in slug:
+        return 'whale'
     if re.search(r'snorkel|whale|kerama|diving|coral', slug):
         return 'snorkel'
     if 'corporate-team-building' in slug:
