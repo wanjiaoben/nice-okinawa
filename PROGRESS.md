@@ -1,3 +1,7 @@
+# HB-1106｜2026-12-31 打工度假英文页与特商法页
+
+新增 `/working-holiday/`（英文，照定稿）和 `/tokushoho/`（日英，照 BJT 那页改，退款照定稿），sitemap 加一条。不放付款按钮，别的页面不动。对支付、付费学习、预授权三项零影响。回退：revert 本 PR。
+
 # Muse-1220-954-1｜2026-12-20 四语商机点评候选
 
 按HB-954三审后直发授权，主站新增马尼拉—那霸直飞商机点评四语，保留三审稿9段（含署名），审核备注不上站；四语新闻列表、原首页新闻数据及sitemap添加入口。无业务逻辑/客户数据改动。发布前原门禁、内容/链接/既有新闻保留、预览检查；按篇回退增量。
@@ -228,3 +232,13 @@ BR-2026-138/139 — 2026-12-26: publish two reviewed four-language news items on
 Muse-1227-954-1 — 2026-12-27: publish one Duet-reviewed four-language business note on the main site (JUNGLIA seven night shows from December 28 to January 3: plan northern Okinawa as a full day and settle the return first). Content only; reviewed text unchanged. Roll back by reverting this PR.
 
 HB-1052 — 2026-12-28: publish the first weekly fishing news on the main site in four languages (year-end fishing: December GT peak, squid season, charters over New Year). Text as reviewed (Yang wrote, Muse cross-checked, Duet third review passed 2026-12-27); prices only as already published. Content only. Roll back by reverting this PR.
+
+HB-1081 — 2026-12-29: fixed contact block (Wan-approved four-language wording, email, WhatsApp, one related service link) at the end of all 403 travel news pages via scripts/news_contact.py; duplicate email sentence removed from three articles; check wired into home-checks so new travel news cannot ship without it. Learning and trade slots defined, no wording yet. Unclassified, not changed: niseko-avalanche-information-gate-safety-20261213, okinawa-licensed-transport-guide-20261104.
+HB-1081 (cont.) — 2026-12-29: learning (196 pages) and used-car (52 pages) blocks added with Wan-approved wording; the two formerly unclassified travel articles now carry the travel block (410 pages). No block by decision: china-one-person-company-market-validation-2026, metareal-work-ban-ai-december-2026, ai-side-job-24-yen-open-books-2026, japan-post-ems-rates-february-2027.
+- HB-1075（2026-12-29）合作页补装访客统计：93 个 partners 页 + 7 个漏装页贴上全站同一个 beacon.js；站点地图补 /partners/、/zh/partners/、/ja/partners/。候选分支 kc/hb-1075-partners-beacon，未上线。四个新闻列表页由发新闻的程序生成，本次未动。
+Goose-1229-MARINE-FEATURES — 2026-12-29: ten humpback whale articles (four languages + zh-Hans sources): private charter price JPY 348,000 -> 384,000 per boat; activity dates 23 January – 18 March 2027 added; OW article direct answer updated. Rollback: revert the merge commit.
+HB-1084 — 2026-12-29: agency-fee wording unified in the 12-08 article (four languages + zh-Hans source): JPY 50,000 under JPY 1,000,000 hammer price, JPY 100,000 at JPY 1,000,000 or more. Rollback: revert the merge commit.
+- HB-1076 (2026-12-29): 新增企业团建宣传页 /zh-hans|en/partners/team-building/ 与新闻稿 okinawa-corporate-team-building-one-desk-karate-2026（简中、英文），与 mice 页互链，劈瓦统一写「可以加，按道场安排」；未进首页卡片（只有两语）。候选，待 Wan 说合并。
+HB-1084 — 2026-12-29: payment wording in the 12-08 article (four languages + zh-Hans source) aligned with the JUC pricing page: JPY 1,000,000 before bidding for a car of JPY 1,000,000 or more, half for a cheaper car, balance before loading; refund in full within 10 business days or kept for the next car. Rollback: revert this PR.
+Muse-1229-954-1 — 2026-12-29: published the business note "daily Kaohsiung–Naha evening flight" in four languages (Duet third review passed 2026-12-29); news indexes, home cards, sitemap and zh-Hans source added. Rollback: revert this PR.
+Goose-1229-MARINE-FEATURES — 2026-12-30: related-service link on the ten humpback whale articles (zh-Hans, en) now points to the whale-swim product page instead of the general snorkel home. Rollback: revert this PR.
